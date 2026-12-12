@@ -1,0 +1,57 @@
+[
+  {
+    "href": "/committees/technology-and-ai/",
+    "name": "Technology & AI",
+    "description": "Explore how a founder can test an AI tool against a real business problem before investing in it."
+  },
+  {
+    "href": "/committees/events-and-programs/",
+    "name": "Events & Programs",
+    "description": "Help turn questions from founders into workshops, peer discussions and practical learning sessions."
+  },
+  {
+    "href": "/committees/women-in-business/",
+    "name": "Women in Business",
+    "description": "Connect women exploring business ownership with mentors, peer support and introductions to potential customers."
+  },
+  {
+    "href": "/committees/legal-and-governance/",
+    "name": "Legal & Governance",
+    "description": "Help founders identify questions about ownership, agreements and governance to discuss with qualified advisers."
+  },
+  {
+    "href": "/committees/digital-media/",
+    "name": "Digital Media",
+    "description": "Share founder stories and clear program updates so members can find opportunities and take part."
+  },
+  {
+    "href": "/committees/student-and-young-entrepreneurs/",
+    "name": "Student & Young Entrepreneurs",
+    "description": "Start with a campus problem, interview a potential customer and shape a first business experiment."
+  },
+  {
+    "href": "/committees/finance-sponsorship-and-membership/",
+    "name": "Finance, Sponsorship & Membership",
+    "description": "Bring member needs, partner support and financial planning together to sustain the proposed forum."
+  },
+  {
+    "href": "/committees/real-estate/",
+    "name": "Real Estate",
+    "description": "Exchange experience on choosing business premises, assessing locations and working with local partners."
+  },
+  {
+    "href": "/committees/health-care/",
+    "name": "Health Care",
+    "description": "Connect care providers and entrepreneurs to explore patient needs and the realities of running a health care business."
+  },
+  {
+    "href": "/committees/retail-and-local-services/",
+    "name": "Retail & Local Services",
+    "description": "Bring shop owners, educators, coaches and service providers together to discuss pricing, customer trust and local growth."
+  },
+  {
+    "href": "/committees/hospitality/",
+    "name": "Hospitality",
+    "description": "Help restaurant, lodging and hospitality founders learn from peers about guest experience, staffing and daily operations."
+  }
+]

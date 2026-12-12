@@ -1,0 +1,20 @@
+{
+  "/": "Home",
+  "/committees/digital-media/": "CommitteesDigitalMedia",
+  "/committees/events-and-programs/": "CommitteesEventsAndPrograms",
+  "/committees/finance-sponsorship-and-membership/": "CommitteesFinanceSponsorshipAndMembership",
+  "/committees/health-care/": "CommitteesHealthCare",
+  "/committees/hospitality/": "CommitteesHospitality",
+  "/committees/": "Committees",
+  "/committees/legal-and-governance/": "CommitteesLegalAndGovernance",
+  "/committees/real-estate/": "CommitteesRealEstate",
+  "/committees/retail-and-local-services/": "CommitteesRetailAndLocalServices",
+  "/committees/student-and-young-entrepreneurs/": "CommitteesStudentAndYoungEntrepreneurs",
+  "/committees/technology-and-ai/": "CommitteesTechnologyAndAi",
+  "/committees/women-in-business/": "CommitteesWomenInBusiness",
+  "/events/": "Events",
+  "/contact/": "Contact",
+  "/membership/": "Membership",
+  "/sponsorship/": "Sponsorship",
+  "/sangamam/": "Sangamam"
+}
