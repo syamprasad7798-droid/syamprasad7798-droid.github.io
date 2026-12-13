@@ -1,57 +1,89 @@
 import {Icon, Scribble} from '../Icons.jsx';
-import { SponsorShowcase } from "../Shared.jsx";
+import {SponsorLogos, audiences, levels, events, programs, extras} from '../Sponsors.jsx';
+import committees from '../committees.json';
+
+const benefits = [
+  ['Reach founders and business owners', 'Meet people working through the practical questions of starting and growing a business.'],
+  ['Build brand visibility', 'Introduce your organization through agreed placements in forum communications and event materials.'],
+  ['Share your expertise', 'Propose a speaker who can help founders solve a specific business problem.'],
+  ['Support new and women entrepreneurs', 'Help create mentoring sessions and peer discussions for first-time founders and women in business.'],
+];
+const facts = [
+  [committees.length, 'industry committees'],
+  [events.length, 'planned flagship events'],
+  [programs.length, 'programs open to sponsors'],
+];
+const steps = [
+  ['Inquire', 'Tell us what you would like to support.'],
+  ['Discuss', 'Explore the audience, format and available opportunities with the forum.'],
+  ['Confirm', 'Agree in writing on the contribution, benefits and timing.'],
+  ['Get recognized', 'The forum would recognize your support through the agreed channels.'],
+];
+const faqs = [
+  ['Can we create a custom package?', 'Yes. Tell us which event, program or audience interests you so we can discuss a suitable combination.'],
+  ['Can we offer in-kind support?', 'We welcome inquiries about venues, equipment, meals and professional services. The forum would confirm what is useful for each activity.'],
+  ['How would payment work?', 'Pricing and payment arrangements would be confirmed in writing. This page does not collect payment.'],
+  ['When would benefits start?', 'The agreed sponsorship terms would set the start date and delivery schedule for each benefit.'],
+];
+
 export function Sponsorship() {
   return (
 <main id="main">
-<section className="page-intro dark"><div className="wrap"><p className="kicker">Sponsorship</p><h1>Become a Founding Sponsor</h1><p>Help founders find mentors, reach customers and learn from other business owners.</p><div className="actions"><a className="btn gold" href="#inquiry">Inquire now</a><a className="btn outline" href="#opportunities">View opportunities</a></div><img className="interior" src="/assets/banyan.webp" alt="" /></div></section>
+<section className="page-intro dark"><div className="wrap"><p className="kicker">Sponsorship</p><h1>Become a Founding Sponsor</h1><p>Help founders find mentors, reach customers and learn from other business owners.</p><div className="actions"><a className="btn gold" href="#inquiry">Start a conversation</a><a className="btn outline" href="#levels">See partnership levels</a></div><img className="interior" src="/assets/banyan.webp" alt="" /></div></section>
+
+<section className="sp-facts"><div className="wrap">
+<ul>{facts.map(([n, label]) => <li key={label}><strong>{n}</strong><span>{label}</span></li>)}</ul>
+<p>TGBF is a proposed nonprofit. These opportunities and benefits are planned. The forum and each sponsor would agree on the details before making a commitment.</p>
+</div></section>
+
+<section className="pad"><div className="wrap sp-why">
+<div><h2>Why <span className="pen">sponsor?<Scribble kind="underline" /></span></h2>
+<h3>Who you’ll reach</h3><ul className="sp-audiences">{audiences.map(a => <li key={a}>{a}</li>)}</ul></div>
+<div className="sp-benefits">{benefits.map(([title, text]) => <article className="benefit" key={title}><h3>{title}</h3><p>{text}</p></article>)}</div>
+</div></section>
+
+<section className="pad ivory" id="levels"><div className="wrap">
+<h2>Partnership levels</h2><p className="sp-lede">Every level is tailored. Pricing is shared on request and confirmed in writing.</p>
+<div className="sp-levels">{levels.map((l, i) => <article key={l.name} className={i === 0 ? 'featured' : undefined}>
+<h3>{l.name}</h3><p>{l.summary}</p>
+<ul>{l.benefits.map(b => <li key={b}>{b}</li>)}</ul>
+<a href="#inquiry" className="inline" data-tier={l.name} aria-label={"Inquire about " + l.name}>Inquire <Icon name="arrowRight" /></a>
+</article>)}</div>
+</div></section>
+
+<section className="pad" id="events"><div className="wrap">
+<h2>Sponsor an event or program</h2><p className="sp-lede">Prefer something focused? Put your name behind a single gathering or a program that matches your goals.</p>
+<div className="sp-split">
+<div><h3>Flagship events</h3><ul className="sp-events">{events.map(e => <li key={e}><span><strong>{e}</strong><small>Dates to be announced</small></span><a className="inline" href="#inquiry" data-sponsor={'Event — ' + e}>Inquire <Icon name="arrowRight" /></a></li>)}</ul></div>
+<div><h3>Programs</h3><div className="sp-programs">{programs.map(p => <article key={p.name}><h4>{p.name}</h4><p>{p.text}</p><a className="inline" href="#inquiry" data-sponsor={'Program — ' + p.name}>Inquire <Icon name="arrowRight" /></a></article>)}</div></div>
+</div>
+<div className="sp-extras"><h3>Add-ons and in-kind support</h3><ul>{extras.map(x => <li key={x}>{x}</li>)}</ul></div>
+</div></section>
+
+<section className="pad ivory sp-founding"><div className="wrap">
+<p className="kicker">Founding sponsors</p><h2>In good company</h2><SponsorLogos /><p className="sp-note">Proposed sponsor lineup · placements awaiting confirmation</p>
+</div></section>
+
 <section className="pad"><div className="wrap">
-<h2>Why <span className="pen">sponsor?<Scribble kind="underline" /></span></h2><p>TGBF is a proposed nonprofit. These opportunities and benefits are planned. The forum and each sponsor would agree on the details before making a commitment.</p><div className="sponsor-cards">
-<article className="benefit"><h3>Reach founders and business owners</h3><p>Meet people working through the practical questions of starting and growing a business.</p></article>
-<article className="benefit"><h3>Build brand visibility</h3><p>Introduce your organization through agreed placements in forum communications and event materials.</p></article>
-<article className="benefit"><h3>Share your expertise</h3><p>Propose a speaker who can help founders solve a specific business problem.</p></article>
-<article className="benefit"><h3>Support new and women entrepreneurs</h3><p>Help create mentoring sessions and peer discussions for first-time founders and women in business.</p></article></div></div></section>
-<section id="opportunities" className="pad"><div className="wrap"><h2>Sponsorship options</h2>
-<nav aria-label="Sponsorship options" className="offer-tabs"><a href="#annual">Annual tiers</a><a href="#sponsor-event">Events</a><a href="#program">Programs</a></nav><section className="support-choice" id="annual"><div className="wrap">
-<h2>Annual sponsorship tiers</h2><div className="sponsor-cards tiers">
-<article className="benefit"><h3>Title</h3><p>Support the forum’s annual program as a whole.</p><strong>Price to be confirmed</strong><a href="#inquiry" className="inline" data-tier="Title">Inquire <Icon name="arrowRight" /></a></article>
-<article className="benefit"><h3>Platinum</h3><p>Build a presence across a selection of flagship gatherings.</p><strong>Price to be confirmed</strong><a href="#inquiry" className="inline" data-tier="Platinum">Inquire <Icon name="arrowRight" /></a></article>
-<article className="benefit"><h3>Gold</h3><p>Connect with founders around a particular business topic.</p><strong>Price to be confirmed</strong><a href="#inquiry" className="inline" data-tier="Gold">Inquire <Icon name="arrowRight" /></a></article>
-<article className="benefit"><h3>Silver</h3><p>Support a selected gathering and its participants.</p><strong>Price to be confirmed</strong><a href="#inquiry" className="inline" data-tier="Silver">Inquire <Icon name="arrowRight" /></a></article>
-<article className="benefit"><h3>Community Partner</h3><p>Contribute local expertise, outreach or in-kind support.</p><strong>Price to be confirmed</strong><a href="#inquiry" className="inline" data-tier="Community Partner">Inquire <Icon name="arrowRight" /></a></article></div><p className="table-hint">Scroll across to compare tiers.</p><div className="sponsor-table" role="region" aria-label="Planned annual benefits by tier" tabIndex="0"><table><caption>Planned annual benefits by tier</caption>
-<thead><tr><th scope="col">Planned benefit</th><th scope="col">Title</th><th scope="col">Platinum</th><th scope="col">Gold</th><th scope="col">Silver</th><th scope="col">Community Partner</th></tr></thead><tbody>
-<tr><th scope="row">Logo placement</th><td>Lead recognition</td><td>Prominent recognition</td><td>Program materials</td><td>Selected event materials</td><td>Partner listing</td></tr><tr><th scope="row">Event passes</th><td>Allocation by agreement</td><td>Allocation by agreement</td><td>Allocation by agreement</td><td>Selected event</td><td>By arrangement</td></tr><tr><th scope="row">Speaking slot</th><td>Keynote considered</td><td>Panel considered</td><td>Session considered</td><td>By arrangement</td><td>By arrangement</td></tr><tr><th scope="row">Booth</th><td>Priority space considered</td><td>Exhibit space considered</td><td>Shared space considered</td><td>By arrangement</td><td>By arrangement</td></tr><tr><th scope="row">Newsletter mentions</th><td>Lead acknowledgment</td><td>Sponsor feature</td><td>Program mention</td><td>Event mention</td><td>Partner mention</td></tr><tr><th scope="row">Social mentions</th><td>Campaign recognition</td><td>Sponsor feature</td><td>Program mention</td><td>Event mention</td><td>Partner mention</td></tr><tr><th scope="row">Committee involvement</th><td>Cross-program discussion</td><td>Program collaboration</td><td>Relevant committee</td><td>Event planning input</td><td>Community outreach</td></tr></tbody></table></div></div></section><section className="support-choice" id="sponsor-event"><div className="wrap">
-<h2>Sponsor an event</h2><div className="sponsor-cards">
-<article className="benefit"><h3>SANGAMAM</h3><p>Dates to be announced</p><a className="inline" href="#inquiry" data-sponsor="Event — SANGAMAM">Inquire →</a></article>
-<article className="benefit"><h3>Startup Demo Day</h3><p>Dates to be announced</p><a className="inline" href="#inquiry" data-sponsor="Event — Startup Demo Day">Inquire →</a></article>
-<article className="benefit"><h3>Investor Forum</h3><p>Dates to be announced</p><a className="inline" href="#inquiry" data-sponsor="Event — Investor Forum">Inquire →</a></article>
-<article className="benefit"><h3>AI &amp; Innovation Summit</h3><p>Dates to be announced</p><a className="inline" href="#inquiry" data-sponsor="Event — AI &amp; Innovation Summit">Inquire →</a></article>
-<article className="benefit"><h3>Women in Business Conference</h3><p>Dates to be announced</p><a className="inline" href="#inquiry" data-sponsor="Event — Women in Business Conference">Inquire →</a></article>
-<article className="benefit"><h3>Leadership Awards</h3><p>Dates to be announced</p><a className="inline" href="#inquiry" data-sponsor="Event — Leadership Awards">Inquire →</a></article>
-<article className="benefit"><h3>Student Startup Challenge</h3><p>Dates to be announced</p><a className="inline" href="#inquiry" data-sponsor="Event — Student Startup Challenge">Inquire →</a></article></div></div></section><section className="support-choice" id="add-ons"><div className="wrap">
-<h2>Event add-ons</h2><ul><li>Lunch</li><li>Networking reception</li><li>Badges and lanyards</li><li>Awards</li></ul></div></section><section className="support-choice" id="program"><div className="wrap">
-<h2>Sponsor a program</h2><div className="sponsor-cards">
-<article className="benefit"><h3>Women in Business</h3><p>Support peer connections and practical guidance for women starting or growing a business.</p><a className="inline" href="#inquiry" data-sponsor="Program — Women in Business">Inquire →</a></article>
-<article className="benefit"><h3>Student Startup Challenge</h3><p>Help students test an idea, practice a pitch and learn from founder feedback.</p><a className="inline" href="#inquiry" data-sponsor="Program — Student Startup Challenge">Inquire →</a></article>
-<article className="benefit"><h3>Technology &amp; AI</h3><p>Support discussions about applying new tools to everyday business problems.</p><a className="inline" href="#inquiry" data-sponsor="Program — Technology &amp; AI">Inquire →</a></article>
-<article className="benefit"><h3>Mentorship</h3><p>Help early-stage founders connect with experienced business owners.</p><a className="inline" href="#inquiry" data-sponsor="Program — Mentorship">Inquire →</a></article></div></div></section></div></section>
-<SponsorShowcase />
-<section className="pad ivory"><div className="wrap">
-<h2>How it works</h2><ol className="sponsor-steps"><li><strong>Inquire</strong><p>Tell us what you would like to support.</p></li><li><strong>Discuss</strong><p>Explore the audience, format and available opportunities with the forum.</p></li><li><strong>Confirm</strong><p>Agree in writing on the contribution, benefits and timing.</p></li><li><strong>Get recognized</strong><p>The forum would recognize your support through the agreed channels.</p></li></ol></div></section>
-<section className="pad"><div className="wrap">
-<h2>Frequently asked questions</h2>
-<details className="sponsor-faq"><summary>Can we create a custom package?</summary><p>Yes. Tell us which event, program or audience interests you so we can discuss a suitable combination.</p></details>
-<details className="sponsor-faq"><summary>Can we offer in-kind support?</summary><p>We welcome inquiries about venues, equipment, meals and professional services. The forum would confirm what is useful for each activity.</p></details>
-<details className="sponsor-faq"><summary>How would payment work?</summary><p>Pricing and payment arrangements would be confirmed in writing. This page does not collect payment.</p></details>
-<details className="sponsor-faq"><summary>When would benefits start?</summary><p>The agreed sponsorship terms would set the start date and delivery schedule for each benefit.</p></details></div></section>
+<h2>How it works</h2><ol className="sponsor-steps">{steps.map(([title, text]) => <li key={title}><strong>{title}</strong><p>{text}</p></li>)}</ol></div></section>
+
 <section id="inquiry" className="dark pad"><div className="wrap join-grid"><div>
 <h2>Sponsorship inquiry</h2><p id="sponsor-preview">Review your draft here, then send it from your email app. You can also write to info@tgbf.com.</p><address className="contact-details"><a href="tel:+12147855046">Phone: +1 214 785-5046</a><a href="mailto:info@tgbf.com">Email: info@tgbf.com</a></address></div>
 <form method="dialog" id="sponsor-preview-form" className="form" aria-labelledby="sponsor-form-title" aria-describedby="sponsor-preview">
 <h3 id="sponsor-form-title">Sponsorship inquiry</h3><div className="fields">
-<label>Full name<input name="name" type="text" autoComplete="name" required /></label><label>Company / Startup<input name="company" type="text" autoComplete="organization" required /></label><label>Email<input name="email" type="email" autoComplete="email" required /></label><label>Phone / WhatsApp<input name="phone" type="tel" autoComplete="tel" required /></label><label>Country<input name="country" type="text" autoComplete="country-name" required /></label>
-<label>Sponsorship interest<select name="interest" required><option value="">Select an option</option><optgroup label="Annual tier"><option value="Annual tier — Title">Title</option><option value="Annual tier — Platinum">Platinum</option><option value="Annual tier — Gold">Gold</option><option value="Annual tier — Silver">Silver</option><option value="Annual tier — Community Partner">Community Partner</option></optgroup><optgroup label="Event"><option value="Event — SANGAMAM">SANGAMAM</option><option value="Event — Startup Demo Day">Startup Demo Day</option><option value="Event — Investor Forum">Investor Forum</option><option value="Event — AI &amp; Innovation Summit">AI &amp; Innovation Summit</option><option value="Event — Women in Business Conference">Women in Business Conference</option><option value="Event — Leadership Awards">Leadership Awards</option><option value="Event — Student Startup Challenge">Student Startup Challenge</option></optgroup><optgroup label="Program"><option value="Program — Women in Business">Women in Business</option><option value="Program — Student Startup Challenge">Student Startup Challenge</option><option value="Program — Technology &amp; AI">Technology &amp; AI</option><option value="Program — Mentorship">Mentorship</option></optgroup></select></label>
+<label>Full name<input name="name" type="text" autoComplete="name" required /></label><label>Company / Startup<input name="company" type="text" autoComplete="organization" required /></label><label>Email<input name="email" type="email" autoComplete="email" required /></label><label>Phone / WhatsApp (optional)<input name="phone" type="tel" autoComplete="tel" /></label><label>Country<input name="country" type="text" autoComplete="country-name" required /></label>
+<label>Sponsorship interest<select name="interest" required><option value="">Select an option</option>
+<optgroup label="Partnership level">{levels.map(l => <option key={l.name} value={'Annual tier — ' + l.name}>{l.name}</option>)}</optgroup>
+<optgroup label="Event">{events.map(e => <option key={e} value={'Event — ' + e}>{e}</option>)}</optgroup>
+<optgroup label="Program">{programs.map(p => <option key={p.name} value={'Program — ' + p.name}>{p.name}</option>)}</optgroup>
+<option value="Not sure yet">Not sure yet</option></select></label>
 <label className="wide">Message<textarea name="message" rows="4" /></label></div>
 <label className="check"><input type="checkbox" name="consent" required />I agree to be contacted by TGBF about this sponsorship inquiry.</label>
 <button className="btn gold">Review email draft<Icon name="arrowRight" /></button><p role="status" /></form></div></section>
+
+<section className="pad"><div className="wrap">
+<h2>Frequently asked questions</h2>
+{faqs.map(([q, a]) => <details className="sponsor-faq" key={q}><summary>{q}</summary><p>{a}</p></details>)}</div></section>
 </main>
   );
 }

@@ -90,7 +90,7 @@ enter('.assembly .monogram',50,-70,.18);
 enter('.about-grid>div:first-child',-94,30);
 enter('.price-list article:first-child',-74,55);
 enter('.price-list article:last-child',74,55);
-enter('.sponsor-steps li,.profile-activities article,#benefits .benefit,.sponsor-brand',0,55);
+enter('.sponsor-steps li,.profile-activities article,#benefits .benefit,.sp-brand',0,55);
 enter('.rail',96,25);
 enter('.pair .portrait-tile',-160,18);
 enter('.pair i',160,18);
@@ -269,37 +269,6 @@ for(const entry of mobile.querySelectorAll(':scope > a,summary')){
   function preview() {menuArt.style.backgroundImage='url("/assets/'+asset+'.webp")';}
   entry.addEventListener('focus',preview);
   entry.addEventListener('pointerenter',preview);
-}
-
-const options = document.querySelector('.offer-tabs');
-if(options) {
-  const container=document.querySelector('#opportunities');
-  const choices=[...options.querySelectorAll('a')];
-  function displayOffer(hash,scroll) {
-    const active=choices.find(a=>a.hash===hash)||choices[0];
-    for (const choice of choices) {
-      document.querySelector(choice.hash).hidden=choice!==active;
-      if (choice===active) choice.setAttribute('aria-current','true');
-      else choice.removeAttribute('aria-current');
-    }
-    document.querySelector('#add-ons').hidden=active.hash!=='#sponsor-event';
-    if(scroll) container.scrollIntoView({behavior:'instant'});
-  }
-  for(const choice of choices) {
-    choice.addEventListener('click',e=>{
-      if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
-      e.preventDefault();
-      history.replaceState(null,'',choice.hash);
-      displayOffer(choice.hash,false);
-    });
-  }
-  const syncOptions=()=>{
-    if (choices.some(a=>a.hash===location.hash)) displayOffer(location.hash,true);
-    else if(location.hash==='#opportunities' || !container.dataset.ready) displayOffer('#annual',false);
-    container.dataset.ready='true';
-  };
-  addEventListener('hashchange',syncOptions);
-  syncOptions();
 }
 
 // Keep native touch and keyboard scrolling. Mouse drag uses the same card stops.

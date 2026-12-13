@@ -39,7 +39,7 @@
 .chapters .roll article:focus-visible h2{outline:none}
 .wing-inner:after{content:"";height:2px;grid-area:3/1;width:42%;margin:auto;background:linear-gradient(to right,#b17f2d var(--progress,0%),#d8d4cc var(--progress,0%))}
 .paths .pathbar a[aria-current]:after{transform:scaleX(var(--fill,1))}
-#about,#vision,#mission,.women-feature,#annual-summit,.page-intro,.invitation,.sponsor-showcase,.working-session,#benefits,#options,.sponsorship .pad,.profile .pad{overflow:clip}
+#about,#vision,#mission,.women-feature,#annual-summit,.page-intro,.invitation,.working-session,#benefits,#options,.sponsorship .pad,.profile .pad{overflow:clip}
 #about .summary{align-items:center}
 #about .summary h2{margin:0}
 .women-panel .women-discussion{border:9px solid #fffdf6;border-radius:5px;rotate:-3deg;box-shadow:0 18px 60px #0005}
@@ -120,8 +120,6 @@
  .motion .draw path{stroke-dasharray:1;stroke-dashoffset:var(--remaining,0)}
  .motion .front .art{transform:translateY(var(--travel,0px)) scale(var(--zoom,1))}
  .motion .front .cover{opacity:var(--alpha,1);translate:0 var(--lift,0px)}
- .motion .sponsor-tier .sponsor-brand{transition:transform .3s var(--ease)}
- .motion .sponsor-tier .sponsor-brand:is(:hover,:focus-visible){transform:translateY(-4px)}
 }
 #events,.paths,.contact main{overflow-x:clip}
 .pathbar{overflow:visible}

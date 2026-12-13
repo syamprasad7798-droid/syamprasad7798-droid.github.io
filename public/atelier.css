@@ -102,7 +102,7 @@ header{transition:background .3s}
 #mission summary{padding:25px 0}
 #mission details[open] summary{color:#805316}
 .women-panel img,.about-img{border-radius:0}
-.sponsor-band{background:#eae6db}
+
 .invitation{background:var(--night) url(/assets/banyan.webp) right 5% center/45% auto no-repeat;background-blend-mode:lighten}
 .invitation h2{max-width:8em;color:white;font-size:clamp(58px,7vw,112px);line-height:.97;margin-bottom:40px}
 .invitation h2 em,.close-line em{color:var(--bright)}
@@ -132,15 +132,15 @@ footer input{background:transparent;color:white;border:0;border-bottom:1px solid
 .benefit,.profile-activities article{border:0;border-top:var(--border);padding:25px 12px 12px 0}
 .benefit:hover{transform:none}
 .outcomes article{border-color:var(--gold)}
-.sponsor-cards .benefit{background:none}
+
 .profile-activities{counter-reset:activities}
 .profile-activities article:before{content:counter(activities,decimal-leading-zero);counter-increment:activities;color:var(--antique);font:italic 46px/1 var(--display);display:block;margin-bottom:20px}
 .working-session,.sponsorship #inquiry,#join{background:#0b182e}
 .committee-detail aside{background:white;border-left:2px solid var(--gold)}
 .officer-list .officer{border-radius:0;background:white}
-.directory-grid>a:is(:hover,:focus-visible),.tiers article:focus-within{background:#ebe6d9}
+.directory-grid>a:is(:hover,:focus-visible){background:#ebe6d9}
 .search{background:none;border:none;border-radius:0;border-bottom:1px solid var(--navy);padding-left:0}
-.sponsor-cards.tiers article{background:none}
+
 .guidance aside{border:0!important;outline:none;aspect-ratio:auto;background:none}
 .guidance aside svg{width:65px;height:65px;color:var(--bright)}
 .event{background:white;border-radius:0}
@@ -223,7 +223,6 @@ footer input{background:transparent;color:white;border:0;border-bottom:1px solid
  .page-intro .wrap p{font-size:16px}
  .page-intro .btn{font-size:13px;gap:6px;padding:10px 13px}
  .price-list article{border-radius:0}
- .sponsor-cards.tiers article{padding:22px 0;gap:10px}
 }
 @media(max-width:370px){.scroll-next{font-size:0}.scroll-next i{width:42px;height:42px}.head>.btn.gold{padding:7px 11px}}
 @media(prefers-reduced-motion:no-preference){
@@ -258,34 +257,11 @@ footer input{background:transparent;color:white;border:0;border-bottom:1px solid
  #mobile-nav .directory-list{padding:8px 0 12px 14px}
  #mobile-nav .directory-list a{font-size:16px}
 }
-.offer-tabs{display:flex;align-items:stretch;gap:clamp(14px,3.5vw,72px);border-bottom:var(--border);margin-bottom:35px}
-.offer-tabs a{display:flex;align-items:center;padding:10px 0 16px;font-size:clamp(15px,1.45vw,22px);font-weight:500;color:var(--slate);position:relative}
-.offer-tabs a:after{position:absolute;content:"";inset:auto 0 -1px;height:3px;background:var(--gold);transform:scaleX(0);transition:.25s}
-.offer-tabs a:is(:hover,:focus-visible,[aria-current]):after{transform:none}
-.offer-tabs a[aria-current]{color:var(--night)}
-.support-choice{padding:0}
-.support-choice .wrap{width:auto}
-.support-choice .sponsor-cards{display:block}
-.support-choice .benefit{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-block:18px}
-.support-choice .benefit h3{margin:0;width:40%;font-size:clamp(24px,2vw,42px)}
-.support-choice .benefit p{max-width:39%;margin:0}
-.support-choice .benefit .inline{margin-left:auto}
-.support-choice h2{font-size:clamp(30px,2.8vw,46px)}
-#opportunities{background:white}
-#add-ons{padding-top:35px}
-@media(max-width:740px){.support-choice .benefit h3,.support-choice .benefit p{width:100%;max-width:100%}.support-choice .benefit .inline{margin:0}}
+
 .directory-list .wheel-shortcut{color:var(--bright)}
 .head .directory-list .wheel-shortcut{grid-column:1/-1;grid-row:7;border-top:1px solid #fff3;margin-top:10px}
 .head .directory-list .wheel-shortcut:focus-visible{outline-offset:0}
 @media(max-width:740px){.menu-art{pointer-events:none}}
-
-/* The sponsor hierarchy stays centered at every screen size. */
-#sponsors { text-align:center }
-#sponsors .sponsor-tier { display:flex;flex-direction:column;gap:1rem;align-items:center;text-align:center }
-#sponsors .sponsor-tier h3 { justify-content:center;text-align:center;margin:0 }
-#sponsors .sponsor-tier ul { display:flex;flex-direction:row;flex-wrap:nowrap;width:100%;overflow-x:auto;gap:.85rem }
-#sponsors .sponsor-tier li:first-child { margin-inline-start:auto }
-#sponsors .sponsor-tier li:last-child { margin-inline-end:auto }
 
 /* Dallas skyline and the forum's navy-and-gold palette. */
 :root{--night:#0b2140;--navy:#142f54}
@@ -293,7 +269,7 @@ footer input{background:transparent;color:white;border:0;border-bottom:1px solid
 #home .lead>p:last-of-type{color:#f1f3f7}
 #vision{background:#102b50;text-align:center}
 #vision:before{background:radial-gradient(ellipse at center,#21446d,transparent 78%)}
-#vision .kicker,#sponsors .kicker{justify-content:center;color:#f4d49b}
+#vision .kicker{justify-content:center;color:#f4d49b}
 #vision blockquote{max-width:100%;margin-inline:auto;color:#fffaf0;font-size:clamp(22px,2.35vw,38px);line-height:1.3;text-wrap:balance}
 #mission h2{text-align:center;max-width:none;margin:0 auto clamp(24px,3vw,40px)}
 #mission .mission-cards{max-width:1176px;margin-inline:auto;grid-auto-rows:1fr;gap:clamp(14px,1.5vw,22px)}
@@ -307,19 +283,7 @@ footer input{background:transparent;color:white;border:0;border-bottom:1px solid
 .mission-cards svg{width:48px;height:48px;padding:11px;background:#f4ead6;border-radius:50%;color:#77571c;margin-bottom:16px}
 .mission-cards h3,.browse-grid h3{margin:0;color:#142f54;font-size:clamp(21px,2vw,32px)}
 .mission-cards p,.browse-grid p{color:#42536a;line-height:1.6;margin-bottom:0}
-#sponsors.sponsor-showcase{background:radial-gradient(ellipse at top,#224775,#102b50 46%,#091d37);color:#fffaf3;text-align:center}
-#sponsors h2{color:inherit;max-width:19ch;margin:0 auto;text-wrap:balance;font-size:clamp(40px,5.7vw,88px)}
-#sponsors .wrap>p{color:#ebdfc8;max-width:55ch;margin:1.1em auto}
-#sponsors .wrap>.btn{margin:12px auto 24px}
-#sponsors .lineup-note{font-size:.9rem}
-#sponsors .sponsor-tier{border-top:1px solid #e2cb984d;display:flex;flex-direction:column;align-items:center;margin:auto;padding:clamp(22px,3vw,44px) 0;max-width:1100px}
-#sponsors .sponsor-tier h3{color:#f2d397;font:500 clamp(22px,2.5vw,38px)/1.2 var(--display);min-width:0}
-#sponsors .sponsor-tier ul{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;overflow:visible}
-#sponsors .sponsor-tier li{margin:0}
-#sponsors .sponsor-brand{border-radius:10px;background:#fffdf7;color:#142f54;width:clamp(138px,19vw,256px);min-height:112px;padding:16px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px}
-#sponsors .sponsor-brand img{width:100%;height:58px;object-fit:contain}
-#sponsors .sponsor-tier:first-of-type .sponsor-brand{width:clamp(220px,32vw,400px);min-height:144px}
-#sponsors .sponsor-vacancy{border:1px dashed #ae946c;background:#ffffff0a;color:#fff2db;border-radius:9px}
+
 .committee-search{display:block;max-width:560px;font-weight:600;margin:24px 0 16px}
 .committee-search input{display:block;width:100%;margin-top:8px;border:1px solid #8392a3;border-radius:8px;background:white;padding:14px;font:inherit}
 .letters{display:flex;flex-wrap:wrap;gap:5px;margin:18px 0}
@@ -338,7 +302,7 @@ footer input{background:transparent;color:white;border:0;border-bottom:1px solid
 .summit-cover .kicker{color:var(--bright)}
 .head nav{gap:clamp(12px,1.6vw,32px)}
 @media(max-width:850px){.browse-grid,.mission-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.browse-grid,.mission-cards{grid-template-columns:1fr}#home.front{background-position:60% center}#committees .wheel li:nth-child(8){width:37%}#sponsors .sponsor-tier li.sponsor-vacancy{flex-basis:124px}}
+@media(max-width:600px){.browse-grid,.mission-cards{grid-template-columns:1fr}#home.front{background-position:60% center}#committees .wheel li:nth-child(8){width:37%}}
 
 /* Slightly tighter page rhythm while retaining readable text and controls. */
 main .pad:not(.summit-cover){padding-block:clamp(48px,5.2vw,92px)}

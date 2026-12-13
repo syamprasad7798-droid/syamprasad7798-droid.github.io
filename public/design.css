@@ -106,28 +106,19 @@ header.solid{box-shadow:0 3px 20px #092e3209}
 .vision-band,.women-feature,.working-session{background:var(--night);color:white}
 .vision-band blockquote{font:400 clamp(30px,3.1vw,56px)/1.2 var(--display);letter-spacing:-.02em;margin:0;max-width:50ch}
 #mission .wrap{display:grid;grid-template-columns:1fr 2fr}
-#mission .mission-grid,.directory-grid,.sponsor-cards.tiers{display:block;counter-reset:row}
+#mission .mission-grid,.directory-grid{display:block;counter-reset:row}
 #mission summary{justify-content:start;gap:20px;padding:20px 0}
 #mission summary:after{margin-left:auto}
 #mission svg{color:var(--teal);width:28px;height:28px;flex:none}
 #mission h3{margin:0;font:400 clamp(23px,2.1vw,38px)/1.2 var(--display)}
 #mission details p{padding:0 0 18px 48px;max-width:64ch}
 .committee-index{display:grid;grid-template-columns:1fr 1fr;gap:0 6%;margin-bottom:32px}
-.committee-index a,.directory-grid>a,.sponsor-cards.tiers article{display:flex;align-items:center;gap:20px;border:0;border-top:var(--border);border-radius:0;padding:21px 0;font-size:clamp(17px,1.5vw,24px);transition:.25s}
+.committee-index a,.directory-grid>a{display:flex;align-items:center;gap:20px;border:0;border-top:var(--border);border-radius:0;padding:21px 0;font-size:clamp(17px,1.5vw,24px);transition:.25s}
 .committee-index svg{margin-left:auto;flex:none;width:18px}
-.committee-index a:before,.directory-grid>a:before,.tiers article:before{counter-increment:row;content:counter(row,decimal-leading-zero);color:var(--antique);font:500 13px var(--body)}
+.committee-index a:before,.directory-grid>a:before{counter-increment:row;content:counter(row,decimal-leading-zero);color:var(--antique);font:500 13px var(--body)}
 .committee-index{counter-reset:row}
-.committee-index a:is(:hover,:focus-visible),.directory-grid>a:is(:hover,:focus-visible),.tiers article:focus-within{padding-inline:15px;background:#e9efea;color:var(--teal)}
-.sponsor-tier,.sponsor-tier:first-of-type{display:flex;align-items:center;gap:20px;text-align:left;border-top:var(--border);background:none;border-radius:0;padding:12px 0}
-.sponsor-tier h3,.sponsor-tier:first-of-type h3{min-width:25%;color:var(--night);justify-content:start;margin:0}
-.sponsor-tier h3:before,.sponsor-tier h3:after{display:none}
-.sponsor-tier ul{padding:8px 0;flex-wrap:wrap}
-.sponsor-tier li:first-child{margin-left:0}
-.sponsor-brand,.sponsor-vacancy{min-height:70px;border-radius:6px;font-size:14px}
-.sponsor-tier li.sponsor-vacancy{flex-basis:132px}
-.sponsor-showcase{text-align:left}
-.sponsor-brand img,.sponsor-tier:first-of-type img{height:42px}
-.sponsor-band{background:#e5eee6}
+.committee-index a:is(:hover,:focus-visible),.directory-grid>a:is(:hover,:focus-visible){padding-inline:15px;background:#e9efea;color:var(--teal)}
+
 footer .copyright a{display:inline-flex;align-items:center;gap:8px}
 footer #newsletter .btn{margin-top:12px;font-size:14px;gap:8px;padding:10px 15px}
 footer .social{display:none}
@@ -147,13 +138,10 @@ footer .social{display:none}
 .search{max-width:600px;border-radius:40px;padding:15px 24px;margin-bottom:14px}
 .directory-grid a{padding-block:28px}
 .directory-grid .officer{display:none}
-.directory-grid h3,.tiers article h3{font:400 clamp(25px,2.2vw,38px)/1.15 var(--display);margin:0;width:40%}
-.directory-grid p,.tiers article p,.tiers article strong{font:400 16px/1.45 var(--body);max-width:40%}
+.directory-grid h3{font:400 clamp(25px,2.2vw,38px)/1.15 var(--display);margin:0;width:40%}
+.directory-grid p{font:400 16px/1.45 var(--body);max-width:40%}
 .directory-grid a:after{content:"→";margin-left:auto;color:var(--teal);font-size:24px}
-.tiers article h3{width:22%}
-.tiers article p{width:35%}
-.tiers .inline{font-size:16px;margin-left:auto}
-.tiers article strong{color:var(--slate);font-size:14px}
+
 .profile-activities article,.benefit,.committee-detail aside{background:transparent;border:0;border-left:1px solid var(--gold);padding:12px 24px;transform:none;border-radius:0}
 .profile-activities h3,.benefit h3,.price-list h3,.event h3{font:400 clamp(25px,2.1vw,36px)/1.15 var(--display)}
 .committee-detail aside{background:var(--ivory);padding:36px}
@@ -214,14 +202,8 @@ dialog .inline{background:none;border:none}
  .pathbar a:first-of-type{border:0}
  .page-intro h1{font-size:6vw}
  .page-intro .interior{top:22%}
- .tiers article{flex-wrap:wrap}
- .tiers article h3{width:30%}
- .tiers article p{width:52%;max-width:none}
- .tiers article strong{margin-left:32px}
  .price-list article{padding:24px}
  .guidance aside{width:80%;text-align:center;padding:18px}
- .sponsor-tier,.sponsor-tier:first-of-type{display:block;padding:22px 0}
- .sponsor-tier h3{margin-bottom:12px}
  .directory-grid h3{width:38%}
 }
 @media(max-width:740px){
@@ -264,18 +246,11 @@ dialog .inline{background:none;border:none}
  .directory-grid a{display:grid;grid-template-columns:24px 1fr auto;gap:8px;padding-block:20px}
  .directory-grid a:after{grid-area:1/3}
  .directory-grid h3,.directory-grid p{grid-column:2;max-width:none;width:auto}
- .tiers article p,.tiers article strong{width:100%;max-width:none;margin:0}
- .tiers article h3{width:80%}
- .tiers .inline{margin-left:0}
  .guidance aside{aspect-ratio:auto;outline:0;width:100%;border-radius:0}
  .guidance aside p{margin:0}
  .benefit,.profile-activities article{padding:10px 14px}
  .four{grid-template-columns:1fr;gap:22px}
  .form input,.form textarea,.form select{font-size:16px}
- .sponsor-tier ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
- .sponsor-tier li:last-child{margin:0}
- .sponsor-vacancy{padding:4px}
- .sponsor-brand img{min-width:0}
  .footer-grid nav{grid-template-columns:1fr 1fr}
 }
 @media(max-width:385px){
@@ -297,7 +272,7 @@ dialog .inline{background:none;border:none}
 .ordinal.calendar{width:17%;right:9%}
 .ordinal.calendar svg{width:100%;position:static;display:block}
 .chapters .inline{scroll-margin-top:calc(var(--strip) + 20px)}
-.sponsor-cards .inline{font-size:15px}
+
 .sponsor-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;padding:0;list-style:none;counter-reset:stage}
 .sponsor-steps li{border-top:var(--border);padding-top:20px}
 .sponsor-steps li:before{counter-increment:stage;content:counter(stage,decimal-leading-zero);display:block;color:var(--teal);font:italic 48px/1 var(--display);margin-bottom:18px}

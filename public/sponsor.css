@@ -1,0 +1,88 @@
+/* Sponsorship: homepage spotlight and the sponsorship page. */
+
+/* Sponsor logo cards, shared by both pages */
+.sp-logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.sp-brand{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:100%;min-height:168px;padding:22px 16px;background:#fffdf8;border:1px solid #c5974c55;border-radius:10px;color:var(--navy);text-align:center;text-decoration:none;transition:border-color .25s,box-shadow .25s,transform .3s var(--ease)}
+.sp-brand img{width:100%;max-width:180px;height:64px;object-fit:contain;margin-bottom:6px}
+.sp-name{font-weight:600}
+.sp-brand small{color:var(--antique);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.sp-brand:is(:hover,:focus-visible){border-color:var(--gold);box-shadow:0 10px 24px #101c341f;transform:translateY(-3px)}
+.sp-note{margin:14px 0 0;color:var(--slate);font-size:13px}
+
+/* Homepage spotlight */
+.sp-home{background:radial-gradient(ellipse at top left,#224775,#102b50 50%,#091d37);color:#fffaf3;overflow:clip}
+.sp-home-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,96px);align-items:center}
+.sp-home .kicker{color:var(--bright)}
+.sp-home h2{color:inherit;margin:0 0 18px;font-size:clamp(36px,3.9vw,64px);text-wrap:balance}
+.sp-home p{color:#e6dcc8;max-width:44ch}
+.sp-home .actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:28px}
+.sp-home .inline{color:var(--bright);text-decoration-color:#f4d49b80}
+.sp-home .sp-note{color:#cbbfa8}
+
+/* Key figures under the page intro */
+.sp-facts{background:var(--navy);color:#fffaf3;padding:clamp(28px,3.5vw,48px) 0}
+.sp-facts ul{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none;margin:0 0 20px;padding:0}
+.sp-facts li{display:flex;align-items:baseline;gap:14px;border-left:1px solid #c5974c80;padding-left:20px}
+.sp-facts strong{font:400 clamp(44px,4.5vw,72px)/1 var(--display);color:var(--bright)}
+.sp-facts span{color:#e6dcc8}
+.sp-facts p{margin:0;color:#b9b2a3;font-size:14px;max-width:80ch}
+
+/* Why sponsor */
+.sp-why{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,5vw,96px)}
+.sp-why>div>h3{margin:28px 0 12px;font:600 13px/1.4 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--antique)}
+.sp-audiences{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.sp-audiences li{border:var(--border);border-radius:30px;padding:7px 14px;font-size:15px}
+.sp-benefits{display:grid;grid-template-columns:1fr 1fr;gap:8px 40px}
+
+.sp-lede{color:var(--slate);max-width:60ch;margin:0 0 32px}
+
+/* Partnership levels */
+#levels.ivory{background:#ebe6d9}
+.sp-levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sp-levels article{display:flex;flex-direction:column;background:white;border:var(--border);border-radius:10px;padding:28px 24px}
+.sp-levels h3{margin:0 0 8px;font:400 clamp(28px,2.3vw,40px)/1.1 var(--display)}
+.sp-levels p{margin:0 0 18px;color:var(--slate)}
+.sp-levels ul{margin:0 0 22px;padding:18px 0 0;border-top:var(--border);list-style:none;flex:1}
+.sp-levels li{position:relative;padding-left:22px;margin-bottom:10px;font-size:15px;line-height:1.45}
+.sp-levels li:before{content:"";position:absolute;left:2px;top:.45em;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.sp-levels .inline{margin-top:auto}
+.sp-levels .featured{background:var(--navy);color:#fffaf3;border-color:var(--navy)}
+.sp-levels .featured p{color:#d7cfbf}
+.sp-levels .featured ul{border-color:#ffffff2e}
+.sp-levels .featured .inline{color:var(--bright);text-decoration-color:#f4d49b80}
+
+/* Events and programs */
+.sp-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,96px)}
+.sp-split>div>h3,.sp-extras h3{margin:0 0 12px;font:600 13px/1.4 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--antique)}
+.sp-events{list-style:none;margin:0;padding:0}
+.sp-events li{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:var(--border);padding:12px 0}
+.sp-events li:last-child{border-bottom:var(--border)}
+.sp-events span{display:flex;flex-direction:column}
+.sp-events strong{font:400 clamp(20px,1.6vw,26px)/1.25 var(--display)}
+.sp-events small{color:var(--slate);font-size:13px}
+.sp-programs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sp-programs article{display:flex;flex-direction:column;border:var(--border);border-radius:10px;padding:20px}
+.sp-programs h4{margin:0 0 6px;font:400 22px/1.2 var(--display)}
+.sp-programs p{margin:0 0 10px;font-size:15px;color:var(--slate)}
+.sp-programs .inline{margin-top:auto}
+.sp-extras{margin-top:clamp(36px,4vw,56px)}
+.sp-extras ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.sp-extras li{background:var(--ivory);border-radius:30px;padding:7px 14px;font-size:15px}
+
+/* Founding sponsors band on the sponsorship page */
+.sp-founding{text-align:center;background:white}
+.sp-founding h2{margin:0 0 32px}
+.sp-founding .sp-logos{max-width:900px;margin:0 auto}
+
+@media(max-width:1100px){
+ .sp-levels{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sp-split,.sp-why,.sp-home-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ .sp-logos,.sp-levels,.sp-benefits,.sp-programs,.sp-facts ul{grid-template-columns:1fr}
+ .sp-facts ul{gap:14px}
+ .sp-brand{min-height:0;padding:18px 16px}
+ .sp-brand img{height:52px}
+ .sp-events li{align-items:flex-start;flex-direction:column;gap:2px}
+}
+@media(prefers-reduced-motion:reduce){.sp-brand{transition:none}.sp-brand:is(:hover,:focus-visible){transform:none}}

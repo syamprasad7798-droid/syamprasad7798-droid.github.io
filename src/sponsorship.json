@@ -1,0 +1,72 @@
+{
+  "sponsors": [
+    {"name": "RealOneInvest", "href": "https://realoneinvest.com/", "logo": "/assets/sponsor-realone.webp", "level": "Title Sponsor"},
+    {"name": "Articella", "href": "https://www.articella.com/", "logo": "/assets/sponsor-articella.svg", "level": "Platinum Sponsor"},
+    {"name": "ZIV", "href": "https://www.ziv.care/", "logo": "/assets/sponsor-ziv.svg", "level": "Platinum Sponsor"}
+  ],
+  "audiences": [
+    "Founders and business owners",
+    "Investors and mentors",
+    "Students and young entrepreneurs",
+    "Women starting or growing a business",
+    "Telugu professionals around the world"
+  ],
+  "levels": [
+    {
+      "name": "Title",
+      "summary": "Support the forum’s annual program as a whole.",
+      "benefits": [
+        "Lead recognition across forum communications",
+        "Keynote opportunity considered",
+        "Priority exhibit space considered",
+        "Involvement across committees and programs"
+      ]
+    },
+    {
+      "name": "Platinum",
+      "summary": "Build a presence across a selection of flagship gatherings.",
+      "benefits": [
+        "Prominent recognition at flagship events",
+        "Panel opportunity considered",
+        "Exhibit space considered",
+        "Sponsor feature in newsletter and social posts"
+      ]
+    },
+    {
+      "name": "Gold",
+      "summary": "Connect with founders around a particular business topic.",
+      "benefits": [
+        "Recognition in program materials",
+        "Session opportunity considered",
+        "Shared exhibit space considered",
+        "Work with a relevant committee"
+      ]
+    },
+    {
+      "name": "Community Partner",
+      "summary": "Contribute local expertise, outreach or in-kind support.",
+      "benefits": [
+        "Partner listing on the forum website",
+        "Partner mention in newsletter and social posts",
+        "Help shape community outreach",
+        "In-kind contributions welcome"
+      ]
+    }
+  ],
+  "events": [
+    "SANGAMAM",
+    "Startup Demo Day",
+    "Investor Forum",
+    "AI & Innovation Summit",
+    "Women in Business Conference",
+    "Leadership Awards",
+    "Student Startup Challenge"
+  ],
+  "programs": [
+    {"name": "Women in Business", "text": "Support peer connections and practical guidance for women starting or growing a business."},
+    {"name": "Student Startup Challenge", "text": "Help students test an idea, practice a pitch and learn from founder feedback."},
+    {"name": "Technology & AI", "text": "Support discussions about applying new tools to everyday business problems."},
+    {"name": "Mentorship", "text": "Help early-stage founders connect with experienced business owners."}
+  ],
+  "extras": ["Lunch", "Networking reception", "Badges and lanyards", "Awards", "Venues", "Equipment", "Meals", "Professional services"]
+}
