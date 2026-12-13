@@ -247,24 +247,6 @@ for (const link of document.querySelectorAll('[data-plan]')) {
 document.querySelectorAll('[data-sponsor]').forEach(link => {
   link.addEventListener('click', () => choose(sponsor.elements.interest, link.dataset.sponsor));
 });
-if (opening) {
-  const homeLinks = document.querySelectorAll('header nav > a[href="/"]');
-  const aboutLinks = document.querySelectorAll('header nav > a[href="/#about"]');
-  const about = document.querySelector('#about');
-  const end = document.querySelector('.ecosystem');
-  let wasAbout = false;
-  function updateSection() {
-    const line = header.offsetHeight + innerHeight * .2;
-    const isAbout = about.getBoundingClientRect().top <= line && end.getBoundingClientRect().top > line;
-    if (isAbout === wasAbout) return;
-    wasAbout = isAbout;
-    for (const link of isAbout ? aboutLinks : homeLinks) link.setAttribute('aria-current','page');
-    for (const link of isAbout ? homeLinks : aboutLinks) link.removeAttribute('aria-current');
-  }
-  addEventListener('scroll',updateSection,{passive:true});
-  updateSection();
-}
-
 const network = document.querySelector('.wheel');
 if (network) {
   const spokes = [...network.querySelectorAll('.spokes')];
