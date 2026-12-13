@@ -6,6 +6,6 @@ export function Sangamam() {
       <article><h3>Mentor roundtables</h3><p>Bring a question about starting or growing a business and compare possible next steps with experienced peers.</p></article>
       <article><h3>Committee introductions</h3><p>Meet people working in your field and explore how you could contribute to a forum program.</p></article>
     </div></div></section>
-    <section className="pad"><div className="wrap"><h2>Take part in SANGAMAM</h2><p>Contact the forum to express interest in attending, mentoring or supporting the annual meetup.</p><div className="actions"><a className="btn gold" href="/contact/">Contact the forum</a><a className="text-link" href="/sponsorship/#sponsor-event">Sponsor this event →</a></div></div></section>
+    <section className="pad"><div className="wrap"><h2>Take part in SANGAMAM</h2><p>Contact the forum to express interest in attending, mentoring or supporting the annual meetup.</p><div className="actions"><a className="btn gold" href="/contact/">Contact the forum</a><a className="text-link" href="/sponsorship/?event=SANGAMAM#inquiry">Sponsor this event →</a></div></div></section>
   </main>;
 }

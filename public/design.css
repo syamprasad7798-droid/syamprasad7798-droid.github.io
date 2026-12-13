@@ -143,7 +143,7 @@ footer .social{display:none}
 .directory-grid a:after{content:"→";margin-left:auto;color:var(--teal);font-size:24px}
 
 .profile-activities article,.benefit,.committee-detail aside{background:transparent;border:0;border-left:1px solid var(--gold);padding:12px 24px;transform:none;border-radius:0}
-.profile-activities h3,.benefit h3,.price-list h3,.event h3{font:400 clamp(25px,2.1vw,36px)/1.15 var(--display)}
+.profile-activities h3,.benefit h3,.price-list h3{font:400 clamp(25px,2.1vw,36px)/1.15 var(--display)}
 .committee-detail aside{background:var(--ivory);padding:36px}
 .working-session{background:radial-gradient(ellipse at 90% 0,#0f5750,transparent 70%),var(--night)}
 #committee-leadership .officer{border-top:var(--border)}
@@ -165,10 +165,7 @@ footer .social{display:none}
 .contact-grid article{border-top:var(--border);padding-top:25px}
 .contact-grid .inline{display:flex;margin-top:16px}
 .contact-grid .contact-details a{font-size:clamp(19px,1.6vw,27px);color:var(--teal)}
-.event-text .inline{margin-top:14px;font-size:15px}
-.event{overflow:hidden;border-radius:2px 38px 2px 2px}
-.event-img{background-color:var(--night)}
-.event:hover .event-img,.event:focus-within .event-img{filter:brightness(1.12)}
+
 dialog{background:var(--ivory);color:var(--navy);border:none;border-radius:16px;padding:clamp(20px,4vw,46px);width:min(92vw,600px)}
 dialog::backdrop{background:#031f20bc}
 dialog h2{font-size:38px}

@@ -1,0 +1,38 @@
+/* Event calendar: Events page and homepage band. */
+.ev-section{background:white}
+.ev-section.ivory{background:var(--ivory)}
+.ev-lede{color:var(--slate);max-width:62ch;margin:0 0 36px}
+
+.ev-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.ev-card{position:relative;display:flex;flex-direction:column;min-height:250px;padding:24px;border-radius:10px}
+.ev-card h3{margin:0 0 10px;font:400 clamp(24px,2vw,32px)/1.15 var(--display)}
+.ev-type{margin:0 0 auto;padding-bottom:28px;font:600 12px/1.4 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--antique)}
+.ev-date{display:flex;align-items:center;gap:8px;margin:0;font-size:15px;color:var(--slate)}
+.ev-date svg{width:18px;height:18px;flex:none}
+.ev-hint{margin:12px 0 0;font-size:14px;color:var(--slate)}
+
+/* SANGAMAM: photo card that leads the calendar */
+.ev-featured{isolation:isolate;overflow:hidden;background:var(--night) center/cover no-repeat;color:white}
+.ev-featured:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#03091933,#030919f0 85%)}
+.ev-featured .ev-type{color:var(--bright)}
+.ev-featured h3{color:white}
+.ev-featured .ev-date{color:#ece4d2}
+.ev-featured .inline{margin-top:14px;color:var(--bright);text-decoration-color:#f4d49b80}
+
+/* Committee-led slots still to be planned */
+.ev-open{border:1.5px dashed #c5974c99;background:var(--ivory);color:var(--navy)}
+.ev-section.ivory .ev-open,.ev-home .ev-open{background:white}
+
+.ev-empty{max-width:640px;border:var(--border);border-radius:10px;padding:28px;background:white}
+.ev-empty p{margin:0 0 6px;color:var(--slate)}
+.ev-empty strong{color:var(--navy)}
+
+/* Homepage band */
+.ev-home{background:var(--ivory)}
+.ev-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.ev-head h2{margin:0}
+
+@media(max-width:1100px){.ev-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ev-grid{grid-template-columns:1fr}.ev-card{min-height:200px}}
+.ev-num{position:absolute;top:18px;right:22px;font:italic 400 34px/1 var(--display);color:#c5974c80}
+.ev-featured .ev-num{color:#f4d49b99}

@@ -55,17 +55,7 @@
 .monogram{width:17%;top:0;right:1%;filter:drop-shadow(0 4px 3px #0003);rotate:10deg}
 .monogram img{width:100%;display:block}
 #events{background:white}
-#events .rail{padding:14px 1px 28px;cursor:grab}
-#events .event{position:relative;display:grid;align-content:end;isolation:isolate;min-height:clamp(355px,34vw,540px);border-radius:8px;cursor:grab;background:var(--night)}
-#events .event-img{position:absolute;inset:0;z-index:-2;aspect-ratio:auto;transition:scale .6s var(--ease)}
-#events .program-3{background-size:254% 210%;background-position:14% top}
-#events .event:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 12%,#0107174a 41%,#020819f5 95%);z-index:-1}
-#events .event-text{color:white;padding:clamp(22px,2.25vw,42px)}
-#events .event-text h3{color:white;font-size:clamp(30px,2.6vw,46px)}
-#events .event-text p{color:#faf7ed}
-#events .event-text .inline{color:var(--bright);text-decoration-color:#f6d18a99}
-.event:is(:hover,:focus-within) .event-img{scale:1.07}
-#events .rail + .text-link{display:inline-flex;margin-top:20px}
+
 .invitation{position:relative;isolation:isolate;background:var(--night);padding-block:clamp(92px,10vw,180px);text-align:center}
 .invitation .depth{position:absolute;inset:-21% 0;background:linear-gradient(#030b21a6,#030814cf),url(/assets/community.webp) 50% 36%/cover;z-index:-1}
 .events .invitation .depth{background:linear-gradient(#03081966,#030819c7),url(/assets/event-1.jpg) 50% 63%/cover}
@@ -127,16 +117,11 @@
  .wing-inner:after{visibility:hidden}
  .paths .pathbar a[aria-current]:after{transform:none}
 }
-#events .rail.dragging{scroll-snap-type:none;scroll-behavior:auto;user-select:none;cursor:grabbing}
-#events .rail.dragging *{cursor:grabbing}
-#events :is(#prev,#next){height:46px;width:46px;border-color:#192b4e66;font:26px/1 var(--body)}
-#events :is(#prev,#next):not(:disabled):is(:hover,:focus-visible){background:var(--night);color:white}
+
 @media(prefers-reduced-motion:no-preference){
  .motion .assembly .part2{rotate:calc(-7deg + 12deg * var(--fan,1))}
  .motion .assembly .part3{rotate:calc(13deg - 21deg * var(--fan,1))}
  .motion .assembly .monogram{rotate:calc(-20deg + 30deg * var(--fan,1))}
- .motion .event-text{transition:transform .45s var(--ease)}
- .motion .event:is(:hover,:focus-within) .event-text{transform:translateY(-9px)}
 }
 @media(max-width:900px){.assembly .swoop{left:-7%;top:15%;width:36%}}
 

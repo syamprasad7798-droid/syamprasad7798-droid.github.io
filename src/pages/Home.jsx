@@ -4,6 +4,7 @@ import {FindYourPath} from "../FindYourPath.jsx";
 import {CommitteeWheel} from "../CommitteeWheel.jsx";
 import { Hero } from "../Hero.jsx";
 import { SponsorSpotlight } from "../Sponsors.jsx";
+import { UpcomingEventsBand } from "../EventList.jsx";
 import { WomenSpotlight } from "../Shared.jsx";
 export function Home() {
   return (
@@ -32,6 +33,7 @@ export function Home() {
 <div className="assembly" aria-hidden="true"><img className="gathering" src="/assets/event-1.jpg" alt="" loading="lazy" /><span className="portrait-tile part3" /><span className="portrait-tile part2" /><Scribble kind="swoop" /><div className="monogram"><img src="/assets/logo.webp" loading="lazy" alt="" /></div></div>
 </div>
 </section>
+<UpcomingEventsBand />
 <section className="invitation pad"><div className="depth" aria-hidden="true" /><div className="wrap"><p className="kicker">Founding membership</p><h2>Help shape <em>the forum.</em></h2><a className="btn gold" href="/membership/">Explore membership <Icon name="arrowOut" /></a></div></section>
 </main>
   );

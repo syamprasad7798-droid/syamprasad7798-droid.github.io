@@ -1,8 +1,23 @@
 {
   "sponsors": [
-    {"name": "RealOneInvest", "href": "https://realoneinvest.com/", "logo": "/assets/sponsor-realone.webp", "level": "Title Sponsor"},
-    {"name": "Articella", "href": "https://www.articella.com/", "logo": "/assets/sponsor-articella.svg", "level": "Platinum Sponsor"},
-    {"name": "ZIV", "href": "https://www.ziv.care/", "logo": "/assets/sponsor-ziv.svg", "level": "Platinum Sponsor"}
+    {
+      "name": "RealOneInvest",
+      "href": "https://realoneinvest.com/",
+      "logo": "/assets/sponsor-realone.webp",
+      "level": "Title Sponsor"
+    },
+    {
+      "name": "Articella",
+      "href": "https://www.articella.com/",
+      "logo": "/assets/sponsor-articella.svg",
+      "level": "Platinum Sponsor"
+    },
+    {
+      "name": "ZIV",
+      "href": "https://www.ziv.care/",
+      "logo": "/assets/sponsor-ziv.svg",
+      "level": "Platinum Sponsor"
+    }
   ],
   "audiences": [
     "Founders and business owners",
@@ -54,19 +69,41 @@
     }
   ],
   "events": [
-    "SANGAMAM",
-    "Startup Demo Day",
-    "Investor Forum",
-    "AI & Innovation Summit",
-    "Women in Business Conference",
-    "Leadership Awards",
-    "Student Startup Challenge"
+    {
+      "name": "SANGAMAM",
+      "note": "Annual summit · date to be announced"
+    },
+    {
+      "name": "Committee-led events",
+      "note": "Seven a year, organized by committees · dates to be announced"
+    }
   ],
   "programs": [
-    {"name": "Women in Business", "text": "Support peer connections and practical guidance for women starting or growing a business."},
-    {"name": "Student Startup Challenge", "text": "Help students test an idea, practice a pitch and learn from founder feedback."},
-    {"name": "Technology & AI", "text": "Support discussions about applying new tools to everyday business problems."},
-    {"name": "Mentorship", "text": "Help early-stage founders connect with experienced business owners."}
+    {
+      "name": "Women in Business",
+      "text": "Support peer connections and practical guidance for women starting or growing a business."
+    },
+    {
+      "name": "Student Startup Challenge",
+      "text": "Help students test an idea, practice a pitch and learn from founder feedback."
+    },
+    {
+      "name": "Technology & AI",
+      "text": "Support discussions about applying new tools to everyday business problems."
+    },
+    {
+      "name": "Mentorship",
+      "text": "Help early-stage founders connect with experienced business owners."
+    }
   ],
-  "extras": ["Lunch", "Networking reception", "Badges and lanyards", "Awards", "Venues", "Equipment", "Meals", "Professional services"]
+  "extras": [
+    "Lunch",
+    "Networking reception",
+    "Badges and lanyards",
+    "Awards",
+    "Venues",
+    "Equipment",
+    "Meals",
+    "Professional services"
+  ]
 }

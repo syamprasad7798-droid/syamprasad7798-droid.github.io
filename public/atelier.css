@@ -143,9 +143,7 @@ footer input{background:transparent;color:white;border:0;border-bottom:1px solid
 
 .guidance aside{border:0!important;outline:none;aspect-ratio:auto;background:none}
 .guidance aside svg{width:65px;height:65px;color:var(--bright)}
-.event{background:white;border-radius:0}
-.event .event-img{transition:.4s var(--ease)}
-.event:hover .event-img,.event:focus-within .event-img{filter:contrast(1.2)}
+
 .form,dialog{border-radius:0}
 .form input,.form textarea,.form select{border-radius:0;border:0;border-bottom:1px solid #8893a1;padding:10px}
 .form input[type=checkbox]{accent-color:var(--navy)}

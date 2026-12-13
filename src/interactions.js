@@ -52,15 +52,6 @@ document.addEventListener('click',e=>{
   markRole();
 });
 markRole();
-const rail = document.querySelector('.rail');
-if (rail) {
-const prev = document.querySelector('#prev'), next = document.querySelector('#next');
-function updateCarousel(){prev.disabled=rail.scrollLeft<2;next.disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-2;}
-for(const [btn,direction] of [[prev,-1],[next,1]]){
-  btn.addEventListener('click',()=>rail.scrollBy({left:direction*(rail.children[1].offsetLeft-rail.children[0].offsetLeft),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));
-}
-rail.addEventListener('scroll',updateCarousel,{passive:true});new ResizeObserver(updateCarousel).observe(rail);
-}
 const clear = n=>Math.max(0,Math.min(1,n));
 const ease = n=>1-(1-clear(n))**3;
 let pending=false;
@@ -91,7 +82,6 @@ enter('.about-grid>div:first-child',-94,30);
 enter('.price-list article:first-child',-74,55);
 enter('.price-list article:last-child',74,55);
 enter('.sponsor-steps li,.profile-activities article,#benefits .benefit,.sp-brand',0,55);
-enter('.rail',96,25);
 enter('.pair .portrait-tile',-160,18);
 enter('.pair i',160,18);
 const gallery = document.querySelector('.assembly');
@@ -271,26 +261,3 @@ for(const entry of mobile.querySelectorAll(':scope > a,summary')){
   entry.addEventListener('pointerenter',preview);
 }
 
-// Keep native touch and keyboard scrolling. Mouse drag uses the same card stops.
-if (rail) {
-  let drag;
-  rail.addEventListener('pointerdown',e=>{
-    if(e.pointerType!=='mouse'||e.button!==0||e.target.closest('a,button'))return;
-    drag={x:e.clientX,origin:rail.scrollLeft};
-    rail.setPointerCapture(e.pointerId);
-    rail.classList.add('dragging');
-  });
-  rail.addEventListener('pointermove',e=>{
-    if(drag)rail.scrollLeft=drag.origin+drag.x-e.clientX;
-  });
-  const finish=()=>{
-    if(!drag)return;
-    const step=rail.children[1].offsetLeft-rail.children[0].offsetLeft;
-    const offset=rail.scrollLeft-drag.origin;
-    const distance=Math.abs(offset)>35?Math.sign(offset)*Math.max(1,Math.round(Math.abs(offset)/step)):0;
-    rail.classList.remove('dragging');
-    rail.scrollTo({left:drag.origin+step*distance,behavior:reduced.matches?'instant':'smooth'});
-    drag=null;
-  };
-  rail.addEventListener('lostpointercapture',finish);
-}

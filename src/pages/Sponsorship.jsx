@@ -1,6 +1,7 @@
 import {Icon, Scribble} from '../Icons.jsx';
 import {audiences, levels, events, programs, extras} from '../Sponsors.jsx';
 import committees from '../committees.json';
+import {upcoming} from '../EventList.jsx';
 
 const benefits = [
   ['Reach founders and business owners', 'Meet people working through the practical questions of starting and growing a business.'],
@@ -10,7 +11,7 @@ const benefits = [
 ];
 const facts = [
   [committees.length, 'industry committees'],
-  [events.length, 'planned flagship events'],
+  [upcoming.length, 'events a year'],
   [programs.length, 'programs open to sponsors'],
 ];
 const steps = [
@@ -54,7 +55,7 @@ export function Sponsorship() {
 <section className="pad" id="events"><div className="wrap">
 <h2>Sponsor an event or program</h2><p className="sp-lede">Prefer something focused? Put your name behind a single gathering or a program that matches your goals.</p>
 <div className="sp-split">
-<div><h3>Flagship events</h3><ul className="sp-events">{events.map(e => <li key={e}><span><strong>{e}</strong><small>Dates to be announced</small></span><a className="inline" href="#inquiry" data-sponsor={'Event — ' + e}>Inquire <Icon name="arrowRight" /></a></li>)}</ul></div>
+<div><h3>Events</h3><ul className="sp-events">{events.map(e => <li key={e.name}><span><strong>{e.name}</strong><small>{e.note}</small></span><a className="inline" href="#inquiry" data-sponsor={'Event — ' + e.name}>Inquire <Icon name="arrowRight" /></a></li>)}</ul></div>
 <div><h3>Programs</h3><div className="sp-programs">{programs.map(p => <article key={p.name}><h4>{p.name}</h4><p>{p.text}</p><a className="inline" href="#inquiry" data-sponsor={'Program — ' + p.name}>Inquire <Icon name="arrowRight" /></a></article>)}</div></div>
 </div>
 <div className="sp-extras"><h3>Add-ons and in-kind support</h3><ul>{extras.map(x => <li key={x}>{x}</li>)}</ul></div>
@@ -76,7 +77,7 @@ export function Sponsorship() {
 <label>Full name<input name="name" type="text" autoComplete="name" required /></label><label>Company / Startup<input name="company" type="text" autoComplete="organization" required /></label><label>Email<input name="email" type="email" autoComplete="email" required /></label><label>Phone / WhatsApp (optional)<input name="phone" type="tel" autoComplete="tel" /></label><label>Country<input name="country" type="text" autoComplete="country-name" required /></label>
 <label>Sponsorship interest<select name="interest" required><option value="">Select an option</option>
 <optgroup label="Partnership level">{levels.map(l => <option key={l.name} value={'Annual tier — ' + l.name}>{l.name}</option>)}</optgroup>
-<optgroup label="Event">{events.map(e => <option key={e} value={'Event — ' + e}>{e}</option>)}</optgroup>
+<optgroup label="Event">{events.map(e => <option key={e.name} value={'Event — ' + e.name}>{e.name}</option>)}</optgroup>
 <optgroup label="Program">{programs.map(p => <option key={p.name} value={'Program — ' + p.name}>{p.name}</option>)}</optgroup>
 <option value="Not sure yet">Not sure yet</option></select></label>
 <label className="wide">Message<textarea name="message" rows="4" /></label></div>
