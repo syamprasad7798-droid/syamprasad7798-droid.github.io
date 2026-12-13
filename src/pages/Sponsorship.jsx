@@ -1,5 +1,5 @@
 import {Icon, Scribble} from '../Icons.jsx';
-import {SponsorLogos, audiences, levels, events, programs, extras} from '../Sponsors.jsx';
+import {audiences, levels, events, programs, extras} from '../Sponsors.jsx';
 import committees from '../committees.json';
 
 const benefits = [
@@ -61,7 +61,9 @@ export function Sponsorship() {
 </div></section>
 
 <section className="pad ivory sp-founding"><div className="wrap">
-<p className="kicker">Founding sponsors</p><h2>In good company</h2><SponsorLogos /><p className="sp-note">Proposed sponsor lineup · placements awaiting confirmation</p>
+<p className="kicker">Founding sponsors</p><h2>Your logo could be here</h2>
+<ul className="sp-logos sp-placeholders">{levels.map(l => <li key={l.name}><a className="sp-slot" href="#inquiry" data-tier={l.name}><span className="sp-slot-mark" aria-hidden="true">◇</span><span className="sp-name">Your logo here</span><small>{l.name}</small></a></li>)}</ul>
+<p className="sp-note">Founding sponsor placements are open. Sponsor logos will appear here once confirmed.</p>
 </div></section>
 
 <section className="pad"><div className="wrap">
