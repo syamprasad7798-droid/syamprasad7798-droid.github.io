@@ -135,7 +135,7 @@ footer input{background:transparent;color:white;border:0;border-bottom:1px solid
 .sponsor-cards .benefit{background:none}
 .profile-activities{counter-reset:activities}
 .profile-activities article:before{content:counter(activities,decimal-leading-zero);counter-increment:activities;color:var(--antique);font:italic 46px/1 var(--display);display:block;margin-bottom:20px}
-.working-session,.sponsorship #enquiry,#join{background:#0b182e}
+.working-session,.sponsorship #inquiry,#join{background:#0b182e}
 .committee-detail aside{background:white;border-left:2px solid var(--gold)}
 .officer-list .officer{border-radius:0;background:white}
 .directory-grid>a:is(:hover,:focus-visible),.tiers article:focus-within{background:#ebe6d9}

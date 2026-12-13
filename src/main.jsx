@@ -24,7 +24,7 @@ async function openPage() {
         if (link.pathname === path && !link.hash) link.setAttribute('aria-current','page');
       });
     }, []);
-    return <><a className="skip" href="#main">Skip to content</a><Header/><Page/><Footer/></>;
+    return <><a className="skip" href="#main">Skip to content</a><Header/><Page path={path}/><Footer/></>;
   }
   root.render(<App/>);
 }

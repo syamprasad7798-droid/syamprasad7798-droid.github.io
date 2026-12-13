@@ -2,56 +2,316 @@
   {
     "href": "/committees/technology-and-ai/",
     "name": "Technology & AI",
-    "description": "Explore how a founder can test an AI tool against a real business problem before investing in it."
+    "description": "Explore how a founder can test an AI tool against a real business problem before investing in it.",
+    "tagline": "Technology and industry learning",
+    "purpose": "A small business considering a new tool needs to know what task it improves and how to tell whether it works. This committee would bring technical practitioners and business owners together to evaluate technology against everyday operating needs.",
+    "activities": [
+      {
+        "title": "Explore practical uses of AI",
+        "text": "Demonstrate a practical workflow such as sorting customer inquiries using sample data."
+      },
+      {
+        "title": "Share emerging technology insights",
+        "text": "Compare a manual process with a trial of an AI tool, checking accuracy, time and cost."
+      },
+      {
+        "title": "Shape industry learning sessions",
+        "text": "Invite practitioners to explain where a person should review automated outputs."
+      }
+    ],
+    "session": {
+      "title": "Put a tool through a real task",
+      "text": "An operator would bring a sample of non-sensitive inquiries and show how the team handles them today. Participants would trial a tool on the same examples and review both the time saved and the mistakes introduced.",
+      "takeaway": "A comparison sheet showing where the tool helps, where a person needs to check the work and whether a pilot is worthwhile."
+    },
+    "contributors": "Engineers, AI practitioners and business operators who can demonstrate a tool or bring a process worth improving.",
+    "getInvolved": "Describe one recurring task in your business that you would like the group to examine."
   },
   {
     "href": "/committees/events-and-programs/",
     "name": "Events & Programs",
-    "description": "Help turn questions from founders into workshops, peer discussions and practical learning sessions."
+    "description": "Help turn questions from founders into workshops, peer discussions and practical learning sessions.",
+    "tagline": "Flagship events and workshops",
+    "purpose": "A good forum event should help a participant do something afterward, whether that is revising a pitch or following up with a buyer. This committee would work with subject experts to design gatherings around those outcomes.",
+    "activities": [
+      {
+        "title": "Design year-round gatherings",
+        "text": "Develop networking sessions and learning events between annual summits."
+      },
+      {
+        "title": "Develop workshop proposals",
+        "text": "Pair each workshop proposal with a facilitator, an audience and a practical exercise."
+      },
+      {
+        "title": "Coordinate the proposed event calendar",
+        "text": "Coordinate program calendars and gather participant feedback before repeating a format."
+      }
+    ],
+    "session": {
+      "title": "Design a workshop around a member question",
+      "text": "Organizers would turn a question such as “How do I find my first distributor?” into a working session. They would select a practitioner, outline an exercise and decide how attendees could follow up.",
+      "takeaway": "A session brief with an audience, facilitator, exercise and a concrete takeaway."
+    },
+    "contributors": "Event producers, facilitators, speakers and volunteers who can plan a session or host participants on the day.",
+    "getInvolved": "Propose a session and name one thing attendees should be able to do by the end."
   },
   {
     "href": "/committees/women-in-business/",
     "name": "Women in Business",
-    "description": "Connect women exploring business ownership with mentors, peer support and introductions to potential customers."
+    "description": "Connect women exploring business ownership with mentors, peer support and introductions to potential customers.",
+    "heading": "Women in Business Committee",
+    "tagline": "Encouraging more women to start and grow their own businesses",
+    "purposeImage": {
+      "src": "/assets/women-entrepreneurs-discussion.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": "Three women seated around a conference table discussing documents together"
+    },
+    "purpose": "We want more women to see starting a business as something they can do. You might have a skill you’d like to earn from, a problem you know how to solve, or simply a question about where to begin. Our aim is to help you find the support you need at each stage, from exploring an idea to making your first sale and growing beyond it.",
+    "activities": [
+      {
+        "title": "Explore a business idea",
+        "text": "Offer small workshops where women can explore what they might sell, who would buy it and how to test interest before spending money."
+      },
+      {
+        "title": "Find guidance for the first steps",
+        "text": "Connect aspiring entrepreneurs with experienced women business owners who can talk through startup costs, pricing and the day-to-day work of running a business."
+      },
+      {
+        "title": "Reach customers and funding networks",
+        "text": "Help women find opportunities to meet buyers and business partners. For those exploring finance, arrange conversations with funding professionals about available options and how to prepare."
+      }
+    ],
+    "session": {
+      "title": "Turn a skill into a first offer",
+      "text": "Bring a skill you enjoy using, such as tutoring, cooking or designing. With a mentor and other aspiring founders, you could choose one type of customer, sketch a simple offer and work out what it would cost to try. Together, you could practice asking a potential customer what they need.",
+      "takeaway": "A first offer in your own words, an estimate of your starting costs and one person you could speak with to test the idea."
+    },
+    "contributors": "Women exploring entrepreneurship for the first time are welcome, including those still looking for an idea. Women already in business, mentors, buyers and funding professionals can contribute by sharing experience or making an introduction.",
+    "getInvolved": "What would make it easier for you to start? Tell us what you enjoy doing, the business you’re imagining or the question you’d like a mentor to help you answer."
   },
   {
     "href": "/committees/legal-and-governance/",
     "name": "Legal & Governance",
-    "description": "Help founders identify questions about ownership, agreements and governance to discuss with qualified advisers."
+    "description": "Help founders identify questions about ownership, agreements and governance to discuss with qualified advisers.",
+    "tagline": "Organizational governance",
+    "purpose": "As TGBF takes shape, volunteers need clarity about who can make a decision and where it is recorded. This committee would help the founding team organize governance questions and prepare them for qualified review.",
+    "activities": [
+      {
+        "title": "Support organizational registration",
+        "text": "Prepare a list of registration questions for the founding team and its advisers."
+      },
+      {
+        "title": "Explore governance practices",
+        "text": "Draft committee charters setting out responsibilities and how decisions are documented."
+      },
+      {
+        "title": "Clarify roles and responsibilities",
+        "text": "Develop a simple process for declaring interests and recording meeting decisions."
+      }
+    ],
+    "session": {
+      "title": "Walk through a committee decision",
+      "text": "Volunteers would use a fictional sponsorship proposal to test a draft charter. They would trace who can approve the proposal, how an interest is declared and where the decision should be recorded.",
+      "takeaway": "A sample decision record and a list of charter questions for qualified review."
+    },
+    "contributors": "Governance volunteers, qualified legal professionals and nonprofit administrators with experience preparing charters or board records.",
+    "getInvolved": "Describe a governance process you have helped a volunteer-led organization put into practice."
   },
   {
     "href": "/committees/digital-media/",
     "name": "Digital Media",
-    "description": "Share founder stories and clear program updates so members can find opportunities and take part."
+    "description": "Share founder stories and clear program updates so members can find opportunities and take part.",
+    "tagline": "Digital communications",
+    "purpose": "Members need to know which programs are proposed, which event dates are confirmed and when registration opens. This committee would help the forum publish clear updates that readers can trust and act on.",
+    "activities": [
+      {
+        "title": "Communicate founding updates",
+        "text": "Build an editorial calendar around confirmed program milestones."
+      },
+      {
+        "title": "Share program information",
+        "text": "Turn organizer briefs into accessible web updates with dates, contact details and clear next steps."
+      },
+      {
+        "title": "Coordinate the forum’s digital channels",
+        "text": "Prepare founder interviews and event recaps with contributors’ permission."
+      }
+    ],
+    "session": {
+      "title": "Edit a forum announcement",
+      "text": "An organizer and an editor would work from a sample event brief. They would identify which details are confirmed, check permission for any images and test whether a reader can find the date and next step on a phone.",
+      "takeaway": "A publishable draft and a short list of facts that still need confirmation."
+    },
+    "contributors": "Writers, editors, photographers, designers and accessibility-minded web contributors who can make program information easier to use.",
+    "getInvolved": "Suggest a founder story or share the kind of digital content you would like to help produce."
   },
   {
     "href": "/committees/student-and-young-entrepreneurs/",
     "name": "Student & Young Entrepreneurs",
-    "description": "Start with a campus problem, interview a potential customer and shape a first business experiment."
+    "description": "Start with a campus problem, interview a potential customer and shape a first business experiment.",
+    "tagline": "From a first idea to a first customer",
+    "purpose": "This committee welcomes students and young people who are curious about starting a business. Members could bring a campus problem, a skill or an early prototype and work with peers and mentors to find out who would use it.",
+    "activities": [
+      {
+        "title": "Discover a customer need",
+        "text": "Practice interviewing someone who experiences the problem you want to solve."
+      },
+      {
+        "title": "Test a small offer",
+        "text": "Work with other young founders to turn an idea into a sample, a demo or a first service."
+      },
+      {
+        "title": "Prepare for a first pitch",
+        "text": "Invite alumni and business owners to give feedback before a student showcase."
+      }
+    ],
+    "session": {
+      "title": "Test an idea on campus",
+      "text": "Teams would describe a problem, sketch the simplest offer and rehearse an interview with a potential customer.",
+      "takeaway": "A one-page experiment and a first customer question."
+    },
+    "contributors": "Students, young founders, educators, alumni and mentors who enjoy helping first-time entrepreneurs.",
+    "getInvolved": "Share an idea you would like to test or a skill you could teach."
   },
   {
     "href": "/committees/finance-sponsorship-and-membership/",
     "name": "Finance, Sponsorship & Membership",
-    "description": "Bring member needs, partner support and financial planning together to sustain the proposed forum."
+    "description": "Bring member needs, partner support and financial planning together to sustain the proposed forum.",
+    "tagline": "Member services, community engagement and financial stewardship",
+    "purpose": "This committee would connect membership and community needs with the resources to support them. It would welcome new members, listen to their priorities and help organizers budget for the programs members want.",
+    "activities": [
+      {
+        "title": "Welcome and connect members",
+        "text": "Host introductions where members can ask for help and offer experience."
+      },
+      {
+        "title": "Plan program budgets",
+        "text": "Estimate costs, review available resources and document spending decisions."
+      },
+      {
+        "title": "Develop sponsor relationships",
+        "text": "Match a program’s needs with relevant sponsors and agree on contributions and recognition."
+      }
+    ],
+    "session": {
+      "title": "Budget a member workshop",
+      "text": "Use a sample member request to plan a workshop, estimate costs and outline a sponsorship opportunity.",
+      "takeaway": "A program budget and a short plan for welcoming participants."
+    },
+    "contributors": "Community organizers, finance professionals, sponsor representatives and volunteers interested in the member experience.",
+    "getInvolved": "Tell us how you could welcome new members, plan a budget or help develop a sponsorship proposal."
   },
   {
     "href": "/committees/real-estate/",
     "name": "Real Estate",
-    "description": "Exchange experience on choosing business premises, assessing locations and working with local partners."
+    "description": "Exchange experience on choosing business premises, assessing locations and working with local partners.",
+    "tagline": "Property markets and real estate entrepreneurship",
+    "purpose": "Members could learn how owners, developers, brokers and service providers evaluate a local property opportunity and find customers.",
+    "activities": [
+      {
+        "title": "Understand a local market",
+        "text": "Discuss how operators compare locations, demand and potential uses."
+      },
+      {
+        "title": "Build a project team",
+        "text": "Explore the roles of brokers, contractors and property managers."
+      },
+      {
+        "title": "Evaluate operating costs",
+        "text": "Compare sample estimates for renovation, maintenance and occupancy."
+      }
+    ],
+    "session": {
+      "title": "Review a sample property brief",
+      "text": "Members would compare two fictional locations for a new business and identify the facts they would need before visiting either site.",
+      "takeaway": "A site-visit checklist and questions for a local property professional."
+    },
+    "contributors": "Property entrepreneurs, brokers, developers and professionals who operate or maintain buildings.",
+    "getInvolved": "Share the market or property service you would like to explore."
   },
   {
     "href": "/committees/health-care/",
     "name": "Health Care",
-    "description": "Connect care providers and entrepreneurs to explore patient needs and the realities of running a health care business."
+    "description": "Connect care providers and entrepreneurs to explore patient needs and the realities of running a health care business.",
+    "tagline": "Building businesses that serve patients and providers",
+    "purpose": "This committee would bring health care founders and operators together to understand service gaps, learn how providers buy services and test business ideas with the people who would use them.",
+    "activities": [
+      {
+        "title": "Understand a service gap",
+        "text": "Map a practical challenge in a clinic, care setting or administrative workflow."
+      },
+      {
+        "title": "Learn from operators",
+        "text": "Invite health care leaders to explain procurement, staffing and service delivery."
+      },
+      {
+        "title": "Prepare a pilot proposal",
+        "text": "Define a small operational test and the people whose input it needs."
+      }
+    ],
+    "session": {
+      "title": "Map a clinic workflow",
+      "text": "Use a fictional appointment process to identify delays and sketch a service that could improve scheduling.",
+      "takeaway": "A workflow sketch, a user question and an operational measure to test."
+    },
+    "contributors": "Health care entrepreneurs, clinicians, administrators, technology builders and investors with sector experience.",
+    "getInvolved": "Describe a service challenge or an operational lesson you could share."
   },
   {
     "href": "/committees/retail-and-local-services/",
     "name": "Retail & Local Services",
-    "description": "Bring shop owners, educators, coaches and service providers together to discuss pricing, customer trust and local growth."
+    "description": "Bring shop owners, educators, coaches and service providers together to discuss pricing, customer trust and local growth.",
+    "tagline": "Starting and growing shops and service businesses",
+    "purpose": "A shop owner choosing what to stock and a swim instructor planning a first class face a similar question. Will enough people nearby pay for what they offer? This committee would bring owners together to compare how they test demand, set prices and earn repeat business.",
+    "activities": [
+      {
+        "title": "Understand local demand",
+        "text": "Talk with potential customers about what they buy, which classes they attend and what is missing nearby."
+      },
+      {
+        "title": "Price a product or service",
+        "text": "Compare the costs behind a product sale, a tutoring session or a group lesson."
+      },
+      {
+        "title": "Reach your first customers",
+        "text": "Try a small launch, such as a pop-up shop or a trial class, and track how many customers return."
+      }
+    ],
+    "session": {
+      "title": "Plan a first sale or booking",
+      "text": "Choose one product, class or service. Estimate the cost of delivering it and work out how many sales or bookings would cover that cost.",
+      "takeaway": "A trial price and a small launch plan you can test with local customers."
+    },
+    "contributors": "Shop owners, online retailers, tutors, dance teachers, sports coaches, swim school operators and people preparing to start a local business.",
+    "getInvolved": "Tell us about the product you sell or the service you offer, and one question you would like to discuss with other owners."
   },
   {
     "href": "/committees/hospitality/",
     "name": "Hospitality",
-    "description": "Help restaurant, lodging and hospitality founders learn from peers about guest experience, staffing and daily operations."
+    "description": "Help restaurant, lodging and hospitality founders learn from peers about guest experience, staffing and daily operations.",
+    "tagline": "Entrepreneurship in guest services, food and lodging",
+    "purpose": "Hospitality entrepreneurs could share how they design a guest experience, manage day-to-day operations and bring customers back.",
+    "activities": [
+      {
+        "title": "Map the guest experience",
+        "text": "Follow a sample visit from first inquiry to checkout."
+      },
+      {
+        "title": "Plan for busy periods",
+        "text": "Compare approaches to staffing, supplies and reservations."
+      },
+      {
+        "title": "Build repeat business",
+        "text": "Discuss how operators handle feedback and encourage return visits."
+      }
+    ],
+    "session": {
+      "title": "Prepare for a busy weekend",
+      "text": "Use a sample booking forecast to plan staffing, supplier orders and guest communications.",
+      "takeaway": "A service plan and a checklist for the shift lead."
+    },
+    "contributors": "Hotel and restaurant operators, caterers, guest-service professionals and aspiring hospitality founders.",
+    "getInvolved": "Share the guest experience you want to create or an operating challenge you have solved."
   }
 ]

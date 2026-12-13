@@ -1,13 +1,14 @@
+import {Icon} from './Icons.jsx';
 export function ForumPurpose() {
   return <>
 <section id="vision" className="vision-band dark pad"><div className="wrap"><p className="kicker">Our Vision</p><blockquote>To build an inclusive entrepreneurial ecosystem where individuals with ideas and ambition can access the right mentorship, resources, and connections to turn their vision into reality, while empowering women in business and inspiring the next generation of entrepreneurs.</blockquote></div></section>
 <section id="mission" className="pad"><div className="wrap">
 <h2>Our mission</h2><div className="mission-cards">
-<article><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M3 19h18M5 16l5-5 4 2 6-8m-5 0h5v5" /></svg><h3>Foster entrepreneurship</h3><p>Give aspiring founders a place to exchange ideas with people who have started businesses.</p></article>
-<article><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M9 15c1-7 6-11 12-12 0 6-4 11-11 13l-2-2m2-6H6l-3 5 5-1m6 4-1 5 5-3v-4M6 17l-3 4 4-2" /><circle cx="16" cy="8" r="1.5" /></svg><h3>Support business creation</h3><p>Help founders test an idea and understand the first decisions involved in starting a company.</p></article>
-<article><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="8" r="3" /><path d="M3 20v-2a6 6 0 0 1 12 0v2m0-15a3 3 0 0 1 0 6m3 3c2 1 3 3 3 6" /></svg><h3>Enable mentorship</h3><p>Connect entrepreneurs seeking guidance with mentors who can share practical experience.</p></article>
-<article><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1v14" /></svg><h3>Encourage innovation</h3><p>Bring students, founders and professionals together to explore new ideas and technologies.</p></article>
+<article><Icon name="growth" /><h3>Foster entrepreneurship</h3><p>Give aspiring founders a place to exchange ideas with people who have started businesses.</p></article>
+<article><Icon name="rocket" /><h3>Support business creation</h3><p>Help founders test an idea and understand the first decisions involved in starting a company.</p></article>
+<article><Icon name="people" /><h3>Enable mentorship</h3><p>Connect entrepreneurs seeking guidance with mentors who can share practical experience.</p></article>
+<article><Icon name="book" /><h3>Encourage innovation</h3><p>Bring students, founders and professionals together to explore new ideas and technologies.</p></article>
 <article><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9" /><ellipse cx="12" cy="12" rx="4" ry="9" /><path d="M3 12h18" /></svg><h3>Build global partnerships</h3><p>Help members find collaborators across industries and markets worldwide.</p></article>
-<article><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1v14" /></svg><h3>Promote lifelong learning</h3><p>Create opportunities to keep learning through workshops, webinars and leadership conversations.</p></article></div></div></section>
+<article><Icon name="book" /><h3>Promote lifelong learning</h3><p>Create opportunities to keep learning through workshops, webinars and leadership conversations.</p></article></div></div></section>
   </>;
 }

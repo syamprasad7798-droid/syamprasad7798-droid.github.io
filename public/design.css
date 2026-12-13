@@ -167,7 +167,7 @@ footer .social{display:none}
 .price-list h3{margin-bottom:14px}
 .price-list article p{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 .guidance aside{border-radius:50%;aspect-ratio:1;max-width:360px;place-self:center;display:flex;align-items:center;justify-content:center;flex-direction:column;outline:1px solid var(--gold);outline-offset:10px}
-#join,#enquiry{background:#092729}
+#join,#inquiry{background:#092729}
 .form{background:var(--ivory);color:var(--night);border:0;border-radius:8px}
 .dark .form p,.form h3,.form label{color:var(--navy)}
 .form input,.form select,.form textarea,footer input{border-radius:6px}

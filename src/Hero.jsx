@@ -1,3 +1,4 @@
+import {Icon, Scribble} from './Icons.jsx';
 import { useRef, useState } from "react";
 const artwork=[
   {
@@ -56,9 +57,9 @@ export function Hero() {
 <img className="piece handshake" src="/assets/handshake.webp" alt="A handshake woven from gold threads" fetchPriority="low" hidden={index !== 1} /><img className="piece" src="/assets/globe.webp" alt="A wire globe showing Asia and Africa" fetchPriority="low" hidden={index !== 2} /><img className="piece" src="/assets/banyan.webp" alt="A golden banyan tree" fetchPriority="low" hidden={index !== 3} /><div className="lens" ref={lens} style={{backgroundImage:"url("+artwork[index].src+")",scale:index>1?".84":"1"}} aria-hidden="true" /></div></div>
 <div className="wrap cover"><div className="lead">
 <p className="kicker">Founding vision</p>
-<h1><span>Telugu Global</span><br /><em>Business <span className="pen">Forum<svg aria-hidden="true" className="underline" preserveAspectRatio="none" viewBox="0 0 300 70" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path pathLength="1" d="M4 37 Q89 8 292 31 Q140 27 48 55" /></svg></span></em></h1>
+<h1><span>Telugu Global</span><br /><em>Business <span className="pen">Forum<Scribble kind="underline" /></span></em></h1>
 <p>A proposed global nonprofit connecting Telugu entrepreneurs, mentors and investors to start and grow businesses together.</p>
-<div className="actions"><a href="/membership/" className="btn gold">Explore membership <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5H19V19" /></svg></a></div>
+<div className="actions"><a href="/membership/" className="btn gold">Explore membership <Icon name="arrowOut" /></a></div>
 </div></div>
 <div className="wrap footnote">
 <a className="scroll-next" href="#paths"><i><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3v18M5 14l7 7 7-7" /></svg></i>Scroll to explore</a>
