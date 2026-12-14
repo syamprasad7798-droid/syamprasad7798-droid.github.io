@@ -1,0 +1,44 @@
+/* Our Team page: leadership placeholders. */
+.tm-section{background:white}
+.tm-section.ivory{background:var(--ivory)}
+.tm-lede{color:var(--slate);max-width:60ch;margin:0 0 32px}
+
+.tm-grid{display:grid;gap:16px;list-style:none;margin:0;padding:0}
+.tm-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tm-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tm-one{grid-template-columns:minmax(0,340px)}
+
+.tm-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:28px 18px;background:white;border:1px solid var(--cloud);border-radius:10px}
+.tm-section:not(.ivory) .tm-card{background:var(--ivory)}
+.tm-photo{display:grid;place-items:center;width:clamp(96px,9vw,128px);aspect-ratio:1;margin-bottom:12px;border-radius:50%;background:#efeadc;border:1.5px dashed #c5974c99;color:#8a7346}
+.tm-photo svg{width:55%;height:55%}
+.tm-card strong{font:600 17px/1.35 var(--body);color:var(--navy)}
+.tm-text{display:flex;flex-direction:column;gap:2px}
+.tm-card small{color:var(--slate);font-size:14px}
+
+.tm-lg{padding:36px 24px}
+.tm-lg .tm-photo{width:clamp(150px,14vw,200px)}
+.tm-lg strong{font:400 30px/1.2 var(--display)}
+
+.tm-sm{flex-direction:row;text-align:left;gap:14px;padding:14px 16px}
+.tm-sm .tm-photo{width:56px;margin:0;flex:none}
+.tm-sm strong{display:block;font-size:15px}
+.tm-sm small{display:block;font-size:13px}
+
+.tm-founder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(32px,6vw,120px);align-items:center}
+.tm-founder p:not(.kicker){color:var(--slate);max-width:52ch}
+
+.tm-committees{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+.tm-committees article{border-top:var(--border);padding-top:18px}
+.tm-committees h3{margin:0 0 14px;font:400 clamp(22px,1.8vw,28px)/1.2 var(--display)}
+.tm-committees h3 a{text-decoration:none}
+.tm-committees h3 a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:5px}
+/* The small cards sit on ivory here, so give them a white face. */
+.tm-committees .tm-card{background:white}
+
+.tm-cta{text-align:center}
+.tm-cta p{color:var(--slate);max-width:52ch;margin:0 auto 24px}
+
+@media(max-width:1000px){.tm-committees{grid-template-columns:1fr}.tm-founder{grid-template-columns:1fr}}
+@media(max-width:760px){.tm-three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.tm-three,.tm-two{grid-template-columns:1fr}.tm-one{grid-template-columns:1fr}}

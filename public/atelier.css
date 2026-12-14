@@ -151,8 +151,8 @@ footer input{background:transparent;color:white;border:0;border-bottom:1px solid
 .form label{font-weight:500}
 .dark .chips button.selected,.dark .chips button:hover{color:var(--night)}
 #newsletter button{border-radius:0}
-@media(min-width:1141px){.head nav{margin-inline:auto}}
-@media(max-width:1140px){
+@media(min-width:1301px){.head nav{margin-inline:auto}}
+@media(max-width:1300px){
  :root{--bar:76px;--strip:84px}
  .head .brand picture{width:46px}
  .cover{min-height:clamp(650px,87svh,880px)}
@@ -298,7 +298,7 @@ footer input{background:transparent;color:white;border:0;border-bottom:1px solid
 .summit-cover h1{font-size:clamp(42px,8vw,120px);margin:.2em 0}
 .summit-cover p{max-width:54ch}
 .summit-cover .kicker{color:var(--bright)}
-.head nav{gap:clamp(12px,1.6vw,32px)}
+.head nav{gap:clamp(12px,1.4vw,32px)}
 @media(max-width:850px){.browse-grid,.mission-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.browse-grid,.mission-cards{grid-template-columns:1fr}#home.front{background-position:60% center}#committees .wheel li:nth-child(8){width:37%}}
 
@@ -333,3 +333,6 @@ main .pad:not(.summit-cover){padding-block:clamp(48px,5.2vw,92px)}
 .forum-story img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:12px}
 .about .mission-cards .inline{margin-top:20px}
 @media(max-width:740px){.forum-story{grid-template-columns:1fr}.forum-story img{aspect-ratio:16/9}}
+/* Keep every header link on one line now that the menu has eight entries. */
+.head nav a,.head nav summary,.head>.btn{white-space:nowrap}
+@media(max-width:1500px){.head nav{gap:14px;font-size:14px}}

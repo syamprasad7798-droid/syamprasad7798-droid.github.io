@@ -17,5 +17,7 @@
   "/contact/": "Contact",
   "/membership/": "Membership",
   "/sponsorship/": "Sponsorship",
-  "/sangamam/": "Sangamam"
+  "/sangamam/": "Sangamam",
+  "/team/": "Team",
+  "/investors/": "Investors"
 }

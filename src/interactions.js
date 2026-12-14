@@ -29,7 +29,7 @@ document.addEventListener('keydown', e => {
   if (e.shiftKey && document.activeElement === menu) { e.preventDefault(); last.focus(); }
   if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); menu.focus(); }
 });
-matchMedia('(min-width:1141px)').addEventListener('change', e => { if (e.matches) toggleMenu(false); });
+matchMedia('(min-width:1301px)').addEventListener('change', e => { if (e.matches) toggleMenu(false); });
 function onScroll(){
   header.classList.toggle('solid', scrollY > 12);
   header.style.setProperty('--read',scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight));
@@ -204,7 +204,8 @@ for (const current of document.forms) {
       return key==='consent' ? el.labels[0].textContent.trim() : caption+' — '+value;
     }).filter(Boolean);
     const request = current.id === 'newsletter' ? 'Please subscribe me to your newsletter.' :
-      current===form ? 'I am interested in founding membership.' : 'I would like to discuss sponsorship.';
+      current===form ? 'I am interested in founding membership.' :
+      current.id === 'investor-form' ? 'I am interested in joining the investor network.' : 'I would like to discuss sponsorship.';
     const body = ['Hello TGBF,', '', request, '', ...lines].join('\n');
     feedback.textContent = '';
     message.textContent = body;

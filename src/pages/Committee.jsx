@@ -1,7 +1,6 @@
 import committees from '../committees.json';
 import {Icon} from '../Icons.jsx';
-
-const officers = ['Chairperson', 'Vice Chair', 'Secretary', 'Treasurer'];
+import {committeeRoles} from '../Team.jsx';
 
 // One template for every committee profile; the text lives in committees.json.
 export function Committee({path}) {
@@ -26,7 +25,7 @@ export function Committee({path}) {
 <h2>Who can contribute</h2><p>{c.contributors}</p></div>
 <aside><h3>Get involved</h3><p>{c.getInvolved}</p><a className="btn gold" href={join}>Express interest</a></aside></div></section>
 <section className="pad ivory" id="committee-leadership"><div className="wrap">
-<h2>Committee leadership</h2><div className="officer-list">{officers.map(role => <div className="officer" key={role}><div><strong>{role}</strong><small>Name and photo to follow</small></div></div>)}</div></div></section>
+<h2>Committee leadership</h2><div className="officer-list officer-pair">{committeeRoles.map(role => <div className="officer" key={role}><div><strong>{role}</strong><small>Name and photo to follow</small></div></div>)}</div><a className="inline" href="/team/">Meet the full team <Icon name="arrowRight" /></a></div></section>
 <div className="wrap next"><a className="inline" href="/committees/">All committees</a><a href={next.href} className="inline">Next · {next.name} <Icon name="arrowRight" /></a></div>
 </main>
   );

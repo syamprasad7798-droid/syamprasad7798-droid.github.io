@@ -171,7 +171,7 @@ dialog::backdrop{background:#031f20bc}
 dialog h2{font-size:38px}
 dialog pre{background:white;border:var(--border);padding:15px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 var(--body);max-height:33vh;overflow:auto}
 dialog .inline{background:none;border:none}
-@media(max-width:1140px){
+@media(max-width:1300px){
  :root{--bar:76px;--strip:92px;--edge:5vw}
  .head>.btn{display:flex;margin-left:auto}
  .menu{margin:0;color:var(--night)}
