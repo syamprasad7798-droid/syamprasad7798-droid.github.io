@@ -336,3 +336,28 @@ main .pad:not(.summit-cover){padding-block:clamp(48px,5.2vw,92px)}
 /* Keep every header link on one line now that the menu has eight entries. */
 .head nav a,.head nav summary,.head>.btn{white-space:nowrap}
 @media(max-width:1500px){.head nav{gap:14px;font-size:14px}}
+
+/* Committees dropdown: a wide panel under the header, intro on the left, committees on the right. */
+.head{position:relative}
+.head .directory{position:static}
+.head .cm-panel{position:absolute;top:calc(100% + 2px);left:50%;z-index:30;transform:translateX(-50%);width:min(1040px,calc(100vw - 48px));display:grid;grid-template-columns:270px minmax(0,1fr);background:#081328;color:white;border:1px solid #f4d49b33;border-radius:16px;box-shadow:0 30px 70px #02081780;overflow:hidden;white-space:normal}
+.head .cm-panel a{white-space:normal}
+.cm-intro{display:flex;flex-direction:column;gap:10px;padding:30px 28px;background:radial-gradient(ellipse at top left,#224775,#102b50 60%,#0b1f3d);border-right:1px solid #ffffff14}
+.cm-kicker{margin:0;font:600 11px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--bright)}
+.cm-title{margin:6px 0 0;font:400 32px/1.1 var(--display);color:white}
+.cm-text{margin:0;font-size:14px;line-height:1.55;color:#cbbfa8}
+.head .cm-all{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin-top:auto;padding:11px 18px;border-radius:4px;background:var(--bright);color:#0b1830;font-weight:600;font-size:14px;transition:background .2s}
+.head .cm-all:is(:hover,:focus-visible){background:white;color:#0b1830}
+.head .cm-map{font-size:13px;color:var(--bright)}
+.head .cm-map:is(:hover,:focus-visible){color:white}
+.cm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 8px;max-height:min(72vh,560px);overflow:auto;margin:0;padding:18px;list-style:none}
+.head .cm-grid a{display:flex;align-items:flex-start;gap:14px;padding:12px 14px;border-radius:10px;color:white;transition:background .2s}
+.cm-num{min-width:2ch;font:italic 400 19px/1.15 var(--display);color:#f4d49b8c;transition:color .2s}
+.cm-grid strong{display:block;font:500 15px/1.3 var(--body)}
+.cm-grid small{display:block;margin-top:3px;font-size:12.5px;line-height:1.4;color:#a9b3c6}
+.head .cm-grid a:is(:hover,:focus-visible){background:#ffffff0f;color:var(--bright)}
+.cm-grid a:is(:hover,:focus-visible) .cm-num{color:var(--bright)}
+.head .cm-grid a[aria-current=page]{background:#f4d49b17;color:var(--bright)}
+.head .directory[open] .cm-panel{animation:cm-in .22s ease-out}
+@keyframes cm-in{from{opacity:0;transform:translate(-50%,-6px)}}
+@media(prefers-reduced-motion:reduce){.head .directory[open] .cm-panel{animation:none}}

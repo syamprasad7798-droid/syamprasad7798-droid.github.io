@@ -1,24 +1,4 @@
 {
-  "sponsors": [
-    {
-      "name": "RealOneInvest",
-      "href": "https://realoneinvest.com/",
-      "logo": "/assets/sponsor-realone.webp",
-      "level": "Title Sponsor"
-    },
-    {
-      "name": "Articella",
-      "href": "https://www.articella.com/",
-      "logo": "/assets/sponsor-articella.svg",
-      "level": "Platinum Sponsor"
-    },
-    {
-      "name": "ZIV",
-      "href": "https://www.ziv.care/",
-      "logo": "/assets/sponsor-ziv.svg",
-      "level": "Platinum Sponsor"
-    }
-  ],
   "audiences": [
     "Founders and business owners",
     "Investors and mentors",
@@ -66,16 +46,6 @@
         "Help shape community outreach",
         "In-kind contributions welcome"
       ]
-    }
-  ],
-  "events": [
-    {
-      "name": "Annual Summit",
-      "note": "Flagship yearly event · date to be announced"
-    },
-    {
-      "name": "Committee-led events",
-      "note": "Seven a year, organized by committees · dates to be announced"
     }
   ],
   "programs": [

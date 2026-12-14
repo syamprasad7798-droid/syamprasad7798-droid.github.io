@@ -36,3 +36,26 @@
 @media(max-width:560px){.ev-grid{grid-template-columns:1fr}.ev-card{min-height:200px}}
 .ev-num{position:absolute;top:18px;right:22px;font:italic 400 34px/1 var(--display);color:#c5974c80}
 .ev-featured .ev-num{color:#f4d49b99}
+
+/* Events page timeline: a center line with cards alternating left and right. */
+.ev-timeline{position:relative;list-style:none;margin:0 auto;padding:12px 0;max-width:1080px}
+.ev-timeline:before{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:linear-gradient(var(--gold),#c5974c33)}
+.ev-step{position:relative;display:grid;grid-template-columns:1fr 1fr;padding:14px 0}
+.ev-node{position:absolute;left:50%;top:34px;z-index:1;display:grid;place-items:center;width:52px;height:52px;margin-left:-26px;border-radius:50%;background:white;border:2px solid var(--gold);font:italic 400 20px/1 var(--display);color:var(--navy)}
+.ev-step-card{position:relative;grid-column:1;margin-right:56px;padding:24px 26px;border-radius:10px;border:1.5px dashed #c5974c99;background:var(--ivory)}
+.ev-step:nth-child(even) .ev-step-card{grid-column:2;margin:0 0 0 56px}
+.ev-step-card h3{margin:0 0 10px;font:400 clamp(24px,2vw,32px)/1.15 var(--display)}
+.ev-step-card .ev-type{margin:0 0 14px;padding:0}
+.ev-step-summit .ev-node{background:var(--navy);border-color:var(--navy);color:var(--bright);width:64px;height:64px;margin-left:-32px;top:28px}
+.ev-step-summit .ev-step-card{border:0;background:var(--night) url('/assets/event-1.jpg') center/cover;color:white;isolation:isolate;overflow:hidden;min-height:220px;display:flex;flex-direction:column;justify-content:flex-end}
+.ev-step-summit .ev-step-card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#03091926,#030919f0 80%)}
+.ev-step-summit h3{color:white}
+.ev-step-summit .ev-type{color:var(--bright)}
+.ev-step-summit .ev-date{color:#ece4d2}
+.ev-step-summit .inline{margin-top:12px;color:var(--bright);text-decoration-color:#f4d49b80}
+@media(max-width:760px){
+ .ev-timeline:before{left:25px}
+ .ev-step{grid-template-columns:1fr}
+ .ev-node,.ev-step-summit .ev-node{left:25px;top:20px;width:44px;height:44px;margin-left:-22px;font-size:17px}
+ .ev-step-card,.ev-step:nth-child(even) .ev-step-card{grid-column:1;margin:0 0 0 64px}
+}

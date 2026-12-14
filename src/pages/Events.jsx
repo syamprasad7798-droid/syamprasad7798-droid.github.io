@@ -1,5 +1,5 @@
 import {Scribble} from '../Icons.jsx';
-import {UpcomingEvents, past} from '../EventList.jsx';
+import {EventTimeline, past} from '../EventList.jsx';
 export function Events() {
   return (
 <main id="main">
@@ -20,7 +20,7 @@ export function Events() {
 <section id="upcoming" className="pad ev-section"><div className="wrap"><p className="kicker">Our calendar</p>
 <h2>Upcoming <span className="pen">events<Scribble kind="loop" /></span></h2>
 <p className="ev-lede">TGBF plans eight events a year: the Annual Summit and seven events that any committees can come together to organize. Dates and details will be announced here.</p>
-<UpcomingEvents />
+<EventTimeline />
 </div></section>
 <section id="past" className="pad ivory ev-section"><div className="wrap">
 <h2>Past events</h2>

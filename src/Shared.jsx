@@ -1,12 +1,28 @@
 import {Icon, Scribble} from './Icons.jsx';
 import committees from "./committees.json";
 
-const committeeLinks = committees.map(c => <a key={c.href} href={c.href}>{c.name}</a>);
+const committeeLinks = committees.map(c => <a key={c.href} href={c.href} data-committee={c.name}>{c.name}</a>);
+
+// Desktop Committees dropdown: an intro panel beside every committee with its focus.
+function CommitteeMenu() {
+  return (
+<div className="cm-panel">
+<div className="cm-intro">
+<p className="cm-kicker">Committees</p>
+<p className="cm-title">{committees.length} industry committees</p>
+<p className="cm-text">Members meet by industry to share what works, organize events and back founders.</p>
+<a className="cm-all" href="/committees/">All committees <Icon name="arrowRight" /></a>
+<a className="cm-map" href="/#committees">Explore the committee map ↗</a>
+</div>
+<ul className="cm-grid">{committees.map((c, i) => <li key={c.href}><a href={c.href} data-committee={c.name}><span className="cm-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><span><strong>{c.name}</strong><small>{c.tagline}</small></span></a></li>)}</ul>
+</div>
+  );
+}
 export function Header() {
   return (
 <header><div className="wrap head"><a href="/" className="brand" aria-label="Telugu Global Business Forum"><picture><source type="image/avif" srcSet="/assets/logo.avif" /><source type="image/webp" srcSet="/assets/logo-small.webp" /><img className="emblem" src="/assets/logo.webp" alt="" width="1254" height="1254" /></picture><span>TGBF</span></a>
 <nav aria-label="Main"><a href="/about/">The Forum</a><a href="/team/">Our Team</a>
-<details className="directory"><summary>Committees</summary><div className="directory-list"><a className="directory-title" href="/committees/">All committees</a>{committeeLinks}<a className="wheel-shortcut" href="/#committees">Explore the committee map ↗</a></div></details><a href="/summit/">Summit</a><a href="/membership/">Membership</a><a href="/sponsorship/">Sponsorship</a><a href="/investors/">Investors</a><a href="/events/">Events</a></nav><a className="btn gold" href="/contact/">Get in touch <Icon name="arrowOut" /></a><button className="menu" aria-controls="mobile-nav" aria-expanded="false">Menu<i /></button></div>
+<details className="directory"><summary>Committees</summary><CommitteeMenu /></details><a href="/summit/">Summit</a><a href="/membership/">Membership</a><a href="/sponsorship/">Sponsorship</a><a href="/investors/">Investors</a><a href="/events/">Events</a></nav><a className="btn gold" href="/contact/">Get in touch <Icon name="arrowOut" /></a><button className="menu" aria-controls="mobile-nav" aria-expanded="false">Menu<i /></button></div>
 <nav id="mobile-nav" aria-label="Mobile" hidden><div className="menu-art" aria-hidden="true" /><a href="/">Home</a><a href="/about/">About the Forum</a><a href="/team/">Our Team</a>
 <details className="directory"><summary>Committees</summary><div className="directory-list"><a className="directory-title" href="/committees/">All committees</a><a className="wheel-shortcut" href="/#committees">Explore the committee map ↗</a>{committeeLinks}</div></details><a href="/summit/">Summit</a><a href="/membership/">Membership</a><a href="/sponsorship/">Sponsorship</a><a href="/investors/">Investors</a><a href="/events/">Events</a><a href="/contact/">Contact</a><a className="btn gold" href="/membership/">Join TGBF <Icon name="arrowUpRight" /></a></nav><div className="progress" /></header>
   );

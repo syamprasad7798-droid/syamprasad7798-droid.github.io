@@ -215,7 +215,7 @@ for (const current of document.forms) {
   });
 }
 const committeeName = new URLSearchParams(location.search).get('committee');
-if (form && committeeName && [...document.querySelectorAll('.directory-list a')].some(a=>a.textContent===committeeName)) {
+if (form && committeeName && [...document.querySelectorAll('a[data-committee]')].some(a=>a.dataset.committee===committeeName)) {
   form.elements.message.value = 'I am interested in the ' + committeeName + ' committee.';
 }
 const dropdown = document.querySelector('.head .directory');

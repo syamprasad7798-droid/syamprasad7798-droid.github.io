@@ -35,3 +35,23 @@ export function UpcomingEventsBand() {
 </div></section>
   );
 }
+
+// Events page: the year's events along a vertical timeline.
+export function EventTimeline() {
+  return (
+<ol className="ev-timeline">{upcoming.map((e, i) => {
+  const summit = Boolean(e.href);
+  return (
+<li key={i} className={summit ? 'ev-step ev-step-summit' : 'ev-step'}>
+<span className="ev-node" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+<div className="ev-step-card">
+<p className="ev-type">Event {i + 1} of {upcoming.length} · {e.type}</p>
+<h3>{e.name}</h3>
+<p className="ev-date"><Icon name="calendar" />{e.date}</p>
+{summit ? <a className="inline" href={e.href}>Learn more <Icon name="arrowRight" /></a>
+  : <p className="ev-hint">Any committees can come together to organize this event.</p>}
+</div>
+</li>);
+})}</ol>
+  );
+}
