@@ -17,7 +17,7 @@ export function SponsorSpotlight() {
 <div><p className="kicker">Founding sponsors</p>
 <h2 id="sp-home-title">Founders go further with partners behind them.</h2>
 <p>Founding sponsors help bring the Annual Summit, committee-led events and the mentor network to life.</p>
-<div className="actions"><a className="btn gold" href="/sponsorship/">Become a sponsor <Icon name="arrowRight" /></a><a className="inline" href="/sponsorship/#events">Sponsor an event</a></div></div>
+<div className="actions"><a className="btn gold" href="/sponsorship/">Become a sponsor <Icon name="arrowRight" /></a></div></div>
 <div><SponsorSlots href="/sponsorship/#inquiry" /><p className="sp-note">Founding sponsor placements are open</p></div>
 </div></section>
   );
