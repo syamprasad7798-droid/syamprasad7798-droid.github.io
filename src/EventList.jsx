@@ -10,7 +10,7 @@ function EventCard({event, number}) {
 <li className="ev-card ev-featured" style={{backgroundImage: `url('${event.image}')`}}>
 {num}<p className="ev-type">{event.type}</p><h3>{event.name}</h3>
 <p className="ev-date"><Icon name="calendar" />{event.date}</p>
-<a className="inline" href={event.href}>Explore {event.name} <Icon name="arrowRight" /></a>
+<a className="inline" href={event.href}>Learn more <Icon name="arrowRight" /></a>
 </li>);
   return (
 <li className="ev-card ev-open">

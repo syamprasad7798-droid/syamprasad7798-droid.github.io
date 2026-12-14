@@ -28,7 +28,7 @@ export function About() {
         <div className="mission-cards">
           <article><h3>Join the forum</h3><p>Tell us what you want to learn, where you need introductions or how you could mentor a founder.</p><a className="inline" href="/membership/">Explore membership →</a></article>
           <article><h3>Work with peers</h3><p>Find a proposed committee where your experience can help shape a workshop or guide a new business owner.</p><a className="inline" href="/committees/">Browse committees →</a></article>
-          <article><h3>Meet in person</h3><p>SANGAMAM is our planned annual meetup for founder conversations, mentor roundtables and introductions.</p><a className="inline" href="/sangamam/">Discover SANGAMAM →</a></article>
+          <article><h3>Meet in person</h3><p>The Annual Summit is our planned yearly meetup for founder conversations, mentor roundtables and introductions.</p><a className="inline" href="/summit/">Discover the Annual Summit →</a></article>
         </div>
       </div>
     </section>

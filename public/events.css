@@ -11,7 +11,7 @@
 .ev-date svg{width:18px;height:18px;flex:none}
 .ev-hint{margin:12px 0 0;font-size:14px;color:var(--slate)}
 
-/* SANGAMAM: photo card that leads the calendar */
+/* Annual Summit: photo card that leads the calendar */
 .ev-featured{isolation:isolate;overflow:hidden;background:var(--night) center/cover no-repeat;color:white}
 .ev-featured:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#03091933,#030919f0 85%)}
 .ev-featured .ev-type{color:var(--bright)}

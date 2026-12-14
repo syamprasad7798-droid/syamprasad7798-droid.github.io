@@ -9,17 +9,17 @@ export function Events() {
 <div className="wrap about-grid">
 <div>
 <p className="kicker">The TGBF annual meetup</p>
-<h2 id="summit-title">SANGAMAM</h2>
-<p>What does it take to find your first customers or enter a new market? At SANGAMAM, the forum’s planned annual meetup, founders, students and investors would share what they’ve tried and work through questions like these together.</p>
+<h2 id="summit-title">Annual Summit</h2>
+<p>What does it take to find your first customers or enter a new market? At the forum’s planned Annual Summit, founders, students and investors would share what they’ve tried and work through questions like these together.</p>
 <p><strong>Date and location to be announced.</strong></p>
-<a className="text-link" href="/sangamam/">Explore SANGAMAM</a>
+<a className="text-link" href="/summit/">Explore the Annual Summit</a>
 </div>
 <div className="assembly" aria-hidden="true"><img className="gathering" src="/assets/event-1.jpg" alt="" loading="lazy" /><span className="portrait-tile part3" /><span className="portrait-tile part2" /><Scribble kind="swoop" /><div className="monogram"><img src="/assets/logo.webp" loading="lazy" alt="" /></div></div>
 </div>
 </section>
 <section id="upcoming" className="pad ev-section"><div className="wrap"><p className="kicker">Our calendar</p>
 <h2>Upcoming <span className="pen">events<Scribble kind="loop" /></span></h2>
-<p className="ev-lede">TGBF plans eight events a year: the SANGAMAM annual summit and seven events that any committees can come together to organize. Dates and details will be announced here.</p>
+<p className="ev-lede">TGBF plans eight events a year: the Annual Summit and seven events that any committees can come together to organize. Dates and details will be announced here.</p>
 <UpcomingEvents />
 </div></section>
 <section id="past" className="pad ivory ev-section"><div className="wrap">
