@@ -1,4 +1,5 @@
 import {ForumPurpose} from '../ForumPurpose.jsx';
+import {PersonCard} from '../Team.jsx';
 
 export function About() {
   return <main id="main">
@@ -22,6 +23,20 @@ export function About() {
       </div>
     </section>
     <ForumPurpose/>
+    <section className="pad tm-section ab-leaders" aria-labelledby="ab-leaders-title">
+      <div className="wrap ab-leaders-grid">
+        <div>
+          <p className="kicker">Leadership</p>
+          <h2 id="ab-leaders-title">The people behind the forum</h2>
+          <p>A founder, an Advisory Council, national officers and a chair and vice chair for every committee will guide the forum. Names will be announced as roles are confirmed.</p>
+          <a className="inline" href="/team/">Meet the full team →</a>
+        </div>
+        <ul className="tm-grid tm-two">
+          <PersonCard role="Founder" />
+          <PersonCard role="National President" />
+        </ul>
+      </div>
+    </section>
     <section className="pad ivory">
       <div className="wrap">
         <h2>Get involved</h2>

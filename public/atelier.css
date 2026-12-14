@@ -361,3 +361,15 @@ main .pad:not(.summit-cover){padding-block:clamp(48px,5.2vw,92px)}
 .head .directory[open] .cm-panel{animation:cm-in .22s ease-out}
 @keyframes cm-in{from{opacity:0;transform:translate(-50%,-6px)}}
 @media(prefers-reduced-motion:reduce){.head .directory[open] .cm-panel{animation:none}}
+
+/* "The Forum" dropdown: a small panel under its label. */
+.head .directory.forum-menu{position:relative}
+.head .fm-panel{position:absolute;top:calc(100% + 10px);left:-18px;z-index:30;display:grid;gap:4px;width:330px;padding:10px;background:#081328;border:1px solid #f4d49b33;border-radius:14px;box-shadow:0 30px 70px #02081780}
+.head .fm-panel a{display:block;padding:14px 16px;border-radius:10px;color:white;white-space:normal;transition:background .2s}
+.fm-panel strong{display:block;font:500 15px/1.3 var(--body)}
+.fm-panel small{display:block;margin-top:3px;font-size:12.5px;line-height:1.4;color:#a9b3c6}
+.head .fm-panel a:is(:hover,:focus-visible){background:#ffffff0f;color:var(--bright)}
+.head .fm-panel a[aria-current=page]{background:#f4d49b17;color:var(--bright)}
+.head .forum-menu[open] .fm-panel{animation:fm-in .2s ease-out}
+@keyframes fm-in{from{opacity:0;transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.head .forum-menu[open] .fm-panel{animation:none}}

@@ -11,7 +11,7 @@ function toggleMenu(open, restoreFocus = false) {
   header.querySelector('.head>.btn').inert=open;
   header.querySelector('.brand').inert=open;
   header.querySelector('.head nav').inert=open;
-  if (open) header.querySelector('.head details').open = false;
+  if (open) header.querySelectorAll('.head details').forEach(d => d.open = false);
   document.body.style.overflow = open ? 'hidden' : '';
   document.querySelector('main').inert = open;
   document.querySelector('footer').inert = open;
@@ -218,15 +218,20 @@ const committeeName = new URLSearchParams(location.search).get('committee');
 if (form && committeeName && [...document.querySelectorAll('a[data-committee]')].some(a=>a.dataset.committee===committeeName)) {
   form.elements.message.value = 'I am interested in the ' + committeeName + ' committee.';
 }
-const dropdown = document.querySelector('.head .directory');
+// Header dropdowns: close on an outside click or focus, a link click or Escape, and keep one open at a time.
+const dropdowns = [...document.querySelectorAll('.head .directory')];
+for (const dropdown of dropdowns) dropdown.addEventListener('toggle', () => {
+  if (dropdown.open) dropdowns.forEach(other => { if (other !== dropdown) other.open = false; });
+});
 document.addEventListener('click', event => {
-  if (!dropdown.contains(event.target) || event.target.closest('a')) dropdown.open = false;
+  for (const dropdown of dropdowns) if (!dropdown.contains(event.target) || event.target.closest('a')) dropdown.open = false;
 });
 document.addEventListener('focusin', event => {
-  if (!dropdown.contains(event.target)) dropdown.open = false;
+  for (const dropdown of dropdowns) if (!dropdown.contains(event.target)) dropdown.open = false;
 });
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && dropdown.open) {
+  const dropdown = dropdowns.find(d => d.open);
+  if (event.key === 'Escape' && dropdown) {
     dropdown.open = false;
     dropdown.querySelector('summary').focus();
   }
