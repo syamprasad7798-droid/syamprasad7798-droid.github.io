@@ -1,7 +1,7 @@
 import data from './sponsorship.json';
 import {Icon} from './Icons.jsx';
 
-export const {audiences, levels, programs, extras} = data;
+export const {audiences, levels, extras} = data;
 
 // Open sponsor placements, one per partnership level, until sponsors are confirmed.
 export function SponsorSlots({href = '#inquiry'}) {

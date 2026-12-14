@@ -48,24 +48,6 @@
       ]
     }
   ],
-  "programs": [
-    {
-      "name": "Women in Business",
-      "text": "Support peer connections and practical guidance for women starting or growing a business."
-    },
-    {
-      "name": "Student Startup Challenge",
-      "text": "Help students test an idea, practice a pitch and learn from founder feedback."
-    },
-    {
-      "name": "Technology & AI",
-      "text": "Support discussions about applying new tools to everyday business problems."
-    },
-    {
-      "name": "Mentorship",
-      "text": "Help early-stage founders connect with experienced business owners."
-    }
-  ],
   "extras": [
     "Lunch",
     "Networking reception",

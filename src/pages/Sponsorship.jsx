@@ -1,5 +1,5 @@
 import {Icon, Scribble} from '../Icons.jsx';
-import {SponsorSlots, audiences, levels, programs, extras} from '../Sponsors.jsx';
+import {SponsorSlots, audiences, levels, extras} from '../Sponsors.jsx';
 import committees from '../committees.json';
 import {upcoming} from '../EventList.jsx';
 
@@ -16,7 +16,7 @@ const benefits = [
 const facts = [
   [committees.length, 'industry committees'],
   [upcoming.length, 'events a year'],
-  [programs.length, 'programs open to sponsors'],
+  [levels.length, 'partnership levels'],
 ];
 const steps = [
   ['Inquire', 'Tell us what you would like to support.'],
@@ -25,7 +25,7 @@ const steps = [
   ['Get recognized', 'The forum would recognize your support through the agreed channels.'],
 ];
 const faqs = [
-  ['Can we create a custom package?', 'Yes. Tell us which event, program or audience interests you so we can discuss a suitable combination.'],
+  ['Can we create a custom package?', 'Yes. Tell us which event or audience interests you so we can discuss a suitable combination.'],
   ['Can we offer in-kind support?', 'We welcome inquiries about venues, equipment, meals and professional services. The forum would confirm what is useful for each activity.'],
   ['How would payment work?', 'Pricing and payment arrangements would be confirmed in writing. This page does not collect payment.'],
   ['When would benefits start?', 'The agreed sponsorship terms would set the start date and delivery schedule for each benefit.'],
@@ -57,10 +57,9 @@ export function Sponsorship() {
 </div></section>
 
 <section className="pad" id="events"><div className="wrap">
-<h2>Sponsor an event or program</h2><p className="sp-lede">Prefer something focused? Put your name behind a single gathering or a program that matches your goals.</p>
-<div className="sp-split">
+<h2>Sponsor an event</h2><p className="sp-lede">Prefer something focused? Put your name behind one of the forum’s eight gatherings this year.</p>
+<div className="sp-split sp-events-only">
 <div><h3>{upcoming.length} events a year</h3><ol className="sp-events">{upcoming.map((e, i) => <li key={i}><span className="sp-event-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><span><strong>{e.href ? e.name : 'Committee-led event'}</strong><small>{e.href ? e.type : 'Organized by committees'} · {e.date}</small></span><a className="inline" href="#inquiry" data-sponsor={sponsorValue(e)} aria-label={'Inquire about sponsoring event ' + (i + 1)}>Inquire <Icon name="arrowRight" /></a></li>)}</ol></div>
-<div><h3>Programs</h3><div className="sp-programs">{programs.map(p => <article key={p.name}><h4>{p.name}</h4><p>{p.text}</p><a className="inline" href="#inquiry" data-sponsor={'Program — ' + p.name}>Inquire <Icon name="arrowRight" /></a></article>)}</div></div>
 </div>
 <div className="sp-extras"><h3>Add-ons and in-kind support</h3><ul>{extras.map(x => <li key={x}>{x}</li>)}</ul></div>
 </div></section>
@@ -82,7 +81,6 @@ export function Sponsorship() {
 <label>Sponsorship interest<select name="interest" required><option value="">Select an option</option>
 <optgroup label="Partnership level">{levels.map(l => <option key={l.name} value={'Annual tier — ' + l.name}>{l.name}</option>)}</optgroup>
 <optgroup label="Event">{eventChoices.map(name => <option key={name} value={'Event — ' + name}>{name}</option>)}</optgroup>
-<optgroup label="Program">{programs.map(p => <option key={p.name} value={'Program — ' + p.name}>{p.name}</option>)}</optgroup>
 <option value="Not sure yet">Not sure yet</option></select></label>
 <label className="wide">Message<textarea name="message" rows="4" /></label></div>
 <label className="check"><input type="checkbox" name="consent" required />I agree to be contacted by TGBF about this sponsorship inquiry.</label>
