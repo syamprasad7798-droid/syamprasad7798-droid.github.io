@@ -289,3 +289,21 @@ for(const entry of mobile.querySelectorAll(':scope > a,summary')){
   entry.addEventListener('pointerenter',preview);
 }
 
+
+// Contact details: copy the email address with one tap.
+for (const button of document.querySelectorAll('[data-copy-text]')) {
+  const label = button.querySelector('span');
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(button.dataset.copyText);
+      label.textContent = 'Copied';
+    } catch {
+      // No clipboard access: select the address so it can be copied by hand.
+      const value = button.closest('.cc-email')?.querySelector('.cc-value');
+      if (value) getSelection().selectAllChildren(value);
+      label.textContent = 'Selected';
+    }
+    clearTimeout(button.timer);
+    button.timer = setTimeout(() => { label.textContent = 'Copy'; }, 2000);
+  });
+}

@@ -1,3 +1,4 @@
+import {ContactDetails} from '../ContactDetails.jsx';
 import {Icon, Scribble} from '../Icons.jsx';
 import committees from '../committees.json';
 // Committees that run the forum itself are not business sectors for investors.
@@ -55,7 +56,7 @@ export function Investors() {
 </div></section>
 
 <section id="investor-interest" className="dark pad"><div className="wrap join-grid"><div>
-<h2>Join the investor network</h2><p id="investor-preview">Review your draft here, then send it from your email app. You can also write to teluguglobalbusinessforum@gmail.com.</p><address className="contact-details"><a href="tel:+12147855046">Phone: +1 214 785-5046</a><a href="mailto:teluguglobalbusinessforum@gmail.com">Email: teluguglobalbusinessforum@gmail.com</a></address></div>
+<h2>Join the investor network</h2><p id="investor-preview">Review your draft here, then send it from your email app. You can also reach the forum directly:</p><ContactDetails /></div>
 <form method="dialog" id="investor-form" className="form" aria-labelledby="investor-form-title" aria-describedby="investor-preview">
 <h3 id="investor-form-title">Investor interest</h3><div className="fields">
 <label>Full name<input name="name" type="text" autoComplete="name" required /></label><label>Firm or organization (optional)<input name="company" type="text" autoComplete="organization" /></label><label>Email<input name="email" type="email" autoComplete="email" required /></label><label>Phone / WhatsApp (optional)<input name="phone" type="tel" inputMode="tel" pattern="[\+0-9 \(\)\.\-]{7,20}" title="Use digits, spaces, +, dashes or brackets, at least 7 characters" autoComplete="tel" /></label><label>Country<input name="country" type="text" autoComplete="country-name" required /></label>

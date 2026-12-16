@@ -402,3 +402,34 @@ input[type=checkbox]{width:22px;height:22px;min-width:22px;accent-color:var(--go
 .nf-links a:hover,.nf-links a:focus-visible{border-color:var(--gold,#bb8222);transform:translateY(-2px)}
 .nf-links strong{font-size:20px}
 .nf-links svg{width:20px;height:20px;color:var(--gold,#bb8222)}
+
+/* Contact details: phone and email as two tappable rows. */
+.contact-cards{display:grid;gap:12px;font-style:normal;margin:0 0 1rem;max-width:460px}
+.contact-cards .cc{display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid #c5974c66;border-radius:12px;background:white;color:var(--navy);text-decoration:none;transition:border-color .2s,box-shadow .2s,transform .2s}
+.contact-cards a.cc:hover,.contact-cards .cc-email:hover{border-color:var(--gold,#bb8222);box-shadow:0 8px 24px #0b21401a;transform:translateY(-1px)}
+.contact-cards .cc-main{display:flex;align-items:center;gap:14px;flex:1;min-width:0;color:inherit;text-decoration:none}
+.contact-cards .cc-icon{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#f4ead6;color:#8a5f16}
+.contact-cards .cc-icon svg{width:22px;height:22px}
+.contact-cards .cc-text{display:grid;gap:2px;min-width:0}
+.contact-cards .cc-label{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#8a5f16}
+.contact-cards .cc-value{font-size:clamp(17px,1.4vw,20px);font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.contact-cards .cc-copy{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid #c5974c80;border-radius:99px;background:transparent;color:inherit;font:600 13px/1 var(--body,inherit);cursor:pointer}
+.contact-cards .cc-copy svg{width:16px;height:16px}
+.contact-cards .cc-copy:hover,.contact-cards .cc-copy:focus-visible{border-color:var(--gold,#bb8222);background:#f4ead6}
+/* On navy (footer). */
+.contact-cards.dark .cc{background:#ffffff0d;border-color:#f4d49b40;color:white}
+.contact-cards.dark .cc-icon{background:#f4d49b1f;color:#f4d49b}
+.contact-cards.dark .cc-label{color:#f4d49b}
+.contact-cards.dark .cc-copy{border-color:#f4d49b66}
+.contact-cards.dark .cc-copy:hover,.contact-cards.dark .cc-copy:focus-visible{background:#f4d49b1f}
+.contact-cards.compact .cc{padding:10px 12px;gap:12px}
+.contact-cards.compact .cc-main{gap:12px}
+.contact-cards.compact .cc-icon{width:36px;height:36px}
+.contact-cards.compact .cc-icon svg{width:18px;height:18px}
+.contact-cards.compact .cc-value{font-size:16px}
+/* Email row: the address gets the full width; Copy sits underneath it. */
+.contact-cards .cc-email{flex-direction:column;align-items:stretch;gap:8px}
+.contact-cards .cc-email .cc-copy{align-self:flex-start;margin-left:58px;min-height:34px}
+.contact-cards.compact .cc-email .cc-copy{margin-left:48px}
+.contact-cards .cc-value{overflow-wrap:break-word}
+.contact-cards.compact .cc-value{font-size:15px}

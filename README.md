@@ -9,7 +9,7 @@ Use Node 24 and pnpm. Run `pnpm install`, then `pnpm dev` for development. To re
 - Each page has an `index.html` shell with its title, description and share tags. `src/routes.json` maps each path to a component in `src/pages/`.
 - `pnpm build` builds the site, then `scripts/prerender.mjs` renders every page's content into its HTML (so search engines, link previews and visitors without JavaScript see it) and writes `sitemap.xml` and `robots.txt`.
 - Committees, events and sponsorship details live in `src/committees.json`, `src/events.json` and `src/sponsorship.json`.
-- `vercel.json` sets redirects (trailing slashes, old addresses, the `tgbf-websitee` project), security headers and caching.
+- `vercel.json` sets redirects (trailing slashes and old addresses), security headers and caching.
 
 ## Forms
 

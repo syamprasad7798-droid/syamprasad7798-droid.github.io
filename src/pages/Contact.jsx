@@ -1,5 +1,5 @@
+import {ContactDetails} from '../ContactDetails.jsx';
 import {Icon} from '../Icons.jsx';
-import {EMAIL} from '../site.js';
 
 const topics = ['Membership', 'Mentorship', 'Committees', 'Events', 'Sponsorship', 'Investing', 'Media or partnerships', 'Something else'];
 const routes = [
@@ -30,7 +30,7 @@ export function Contact() {
 </div>
 <aside className="contact-side">
 <h2>Reach the forum</h2>
-<address className="contact-details"><a href="tel:+12147855046">Phone: +1 214 785-5046</a><a href={`mailto:${EMAIL}`}>Email: {EMAIL}</a></address>
+<ContactDetails />
 <p>The forum is run by volunteers, so allow a few days for a reply.</p>
 <h3>Looking for a specific form?</h3>
 <ul className="contact-routes">{routes.map(([title, text, href, label]) => <li key={href}><strong>{title}</strong><span>{text}</span><a className="inline" href={href}>{label} <Icon name="arrowRight" /></a></li>)}</ul>
