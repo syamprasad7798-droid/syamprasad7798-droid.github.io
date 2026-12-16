@@ -373,3 +373,32 @@ main .pad:not(.summit-cover){padding-block:clamp(48px,5.2vw,92px)}
 .head .forum-menu[open] .fm-panel{animation:fm-in .2s ease-out}
 @keyframes fm-in{from{opacity:0;transform:translateY(-6px)}}
 @media(prefers-reduced-motion:reduce){.head .forum-menu[open] .fm-panel{animation:none}}
+
+/* Review fixes: desktop shows the full nav, so the menu button is only for smaller screens. */
+@media(min-width:1301px){.head .menu{display:none}#mobile-nav{display:none!important}}
+main:focus{outline:none}
+.copyright .legal-link{margin-left:1rem;color:inherit;text-decoration:underline;text-underline-offset:3px}
+/* Larger consent checkboxes on phones. */
+input[type=checkbox]{width:22px;height:22px;min-width:22px;accent-color:var(--gold,#bb8222)}
+.proposed-tag{display:inline-block;margin-left:.4rem;padding:2px 8px;border:1px solid currentColor;border-radius:99px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;vertical-align:middle}
+.search-empty{margin:8px 0 20px}.search-empty p{max-width:60ch}
+@media(max-width:420px){#browse h2{font-size:clamp(30px,9vw,40px)}}
+/* Contact page: inquiry form beside the direct details. */
+.contact-grid .form-note{margin:0 0 16px;font-size:15px;opacity:.8}
+.contact-side{border-top:var(--border,1px solid #d8d2c4);padding-top:25px}
+.contact-side h3{margin:32px 0 12px}
+.contact-routes{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.contact-routes li{display:grid;gap:4px}
+.contact-routes .inline{margin-top:2px}
+/* Privacy Policy */
+.policy{max-width:760px}
+.policy section{margin:0 0 34px}
+.policy h2{font-size:clamp(24px,2.2vw,32px);margin:0 0 10px}
+.policy p{max-width:68ch}
+.policy-date{opacity:.7;font-size:15px}
+/* 404 page */
+.nf-links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.nf-links a{display:grid;gap:6px;height:100%;padding:22px;border:1px solid #d8d2c4;border-radius:10px;color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}
+.nf-links a:hover,.nf-links a:focus-visible{border-color:var(--gold,#bb8222);transform:translateY(-2px)}
+.nf-links strong{font-size:20px}
+.nf-links svg{width:20px;height:20px;color:var(--gold,#bb8222)}

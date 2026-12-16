@@ -33,8 +33,8 @@ const faqs = [
 
 export function Sponsorship() {
   return (
-<main id="main">
-<section className="page-intro dark"><div className="wrap"><p className="kicker">Sponsorship</p><h1>Become a Founding Sponsor</h1><p>Help founders find mentors, reach customers and learn from other business owners.</p><div className="actions"><a className="btn gold" href="#inquiry">Start a conversation</a><a className="btn outline" href="#levels">See partnership levels</a></div><img className="interior" src="/assets/banyan.webp" alt="" /></div></section>
+<main id="main" tabIndex={-1}>
+<section className="page-intro dark"><div className="wrap"><p className="kicker">Sponsorship</p><h1>Become a Founding Sponsor</h1><p>Help founders find mentors, reach customers and learn from other business owners.</p><div className="actions"><a className="btn gold" href="#inquiry">Start a conversation</a><a className="btn outline" href="#levels">See partnership levels</a></div><img className="interior" src="/assets/banyan.webp" width="1200" height="800" fetchPriority="high" alt="" /></div></section>
 
 <section className="sp-facts"><div className="wrap">
 <ul>{facts.map(([n, label]) => <li key={label}><strong>{n}</strong><span>{label}</span></li>)}</ul>
@@ -74,16 +74,16 @@ export function Sponsorship() {
 <h2>How it works</h2><ol className="sponsor-steps">{steps.map(([title, text]) => <li key={title}><strong>{title}</strong><p>{text}</p></li>)}</ol></div></section>
 
 <section id="inquiry" className="dark pad"><div className="wrap join-grid"><div>
-<h2>Sponsorship inquiry</h2><p id="sponsor-preview">Review your draft here, then send it from your email app. You can also write to info@tgbf.com.</p><address className="contact-details"><a href="tel:+12147855046">Phone: +1 214 785-5046</a><a href="mailto:info@tgbf.com">Email: info@tgbf.com</a></address></div>
+<h2>Sponsorship inquiry</h2><p id="sponsor-preview">Review your draft here, then send it from your email app. You can also write to teluguglobalbusinessforum@gmail.com.</p><address className="contact-details"><a href="tel:+12147855046">Phone: +1 214 785-5046</a><a href="mailto:teluguglobalbusinessforum@gmail.com">Email: teluguglobalbusinessforum@gmail.com</a></address></div>
 <form method="dialog" id="sponsor-preview-form" className="form" aria-labelledby="sponsor-form-title" aria-describedby="sponsor-preview">
 <h3 id="sponsor-form-title">Sponsorship inquiry</h3><div className="fields">
-<label>Full name<input name="name" type="text" autoComplete="name" required /></label><label>Company / Startup<input name="company" type="text" autoComplete="organization" required /></label><label>Email<input name="email" type="email" autoComplete="email" required /></label><label>Phone / WhatsApp (optional)<input name="phone" type="tel" autoComplete="tel" /></label><label>Country<input name="country" type="text" autoComplete="country-name" required /></label>
+<label>Full name<input name="name" type="text" autoComplete="name" required /></label><label>Company / Startup<input name="company" type="text" autoComplete="organization" required /></label><label>Email<input name="email" type="email" autoComplete="email" required /></label><label>Phone / WhatsApp (optional)<input name="phone" type="tel" inputMode="tel" pattern="[\+0-9 \(\)\.\-]{7,20}" title="Use digits, spaces, +, dashes or brackets, at least 7 characters" autoComplete="tel" /></label><label>Country<input name="country" type="text" autoComplete="country-name" required /></label>
 <label>Sponsorship interest<select name="interest" required><option value="">Select an option</option>
 <optgroup label="Partnership level">{levels.map(l => <option key={l.name} value={'Annual tier — ' + l.name}>{l.name}</option>)}</optgroup>
 <optgroup label="Event">{eventChoices.map(name => <option key={name} value={'Event — ' + name}>{name}</option>)}</optgroup>
 <option value="Not sure yet">Not sure yet</option></select></label>
 <label className="wide">Message<textarea name="message" rows="4" /></label></div>
-<label className="check"><input type="checkbox" name="consent" required />I agree to be contacted by TGBF about this sponsorship inquiry.</label>
+<label className="check"><input type="checkbox" name="consent" required />I agree to be contacted by TGBF about this sponsorship inquiry. See our <a href="/privacy/">Privacy Policy</a>.</label>
 <button className="btn gold">Review email draft<Icon name="arrowRight" /></button><p role="status" /></form></div></section>
 
 <section className="pad"><div className="wrap">

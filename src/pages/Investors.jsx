@@ -1,5 +1,7 @@
 import {Icon, Scribble} from '../Icons.jsx';
 import committees from '../committees.json';
+// Committees that run the forum itself are not business sectors for investors.
+const sectors = committees.filter(c => !['Events & Programs', 'Legal & Governance', 'Finance, Sponsorship & Membership'].includes(c.name));
 import {upcoming} from '../EventList.jsx';
 
 const reasons = [
@@ -24,9 +26,9 @@ const ranges = ['Under $25,000', '$25,000–$100,000', '$100,000–$500,000', 'O
 
 export function Investors() {
   return (
-<main id="main">
+<main id="main" tabIndex={-1}>
 <section className="page-intro dark"><div className="wrap">
-<nav className="crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav><p className="kicker">For investors</p><h1>Invest in the ideas of tomorrow</h1><p>Meet Telugu founders with ideas worth backing, from a first concept to a growing business.</p><div className="actions"><a className="btn gold" href="#investor-interest">Join the investor network</a><a className="btn outline" href="#how">How it works</a></div><img className="interior" src="/assets/handshake.webp" alt="" /></div></section>
+<nav className="crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav><p className="kicker">For investors</p><h1>Invest in the ideas of tomorrow</h1><p>Meet Telugu founders with ideas worth backing, from a first concept to a growing business.</p><div className="actions"><a className="btn gold" href="#investor-interest">Join the investor network</a><a className="btn outline" href="#how">How it works</a></div><img className="interior" src="/assets/handshake.webp" width="1200" height="800" fetchPriority="high" alt="" /></div></section>
 
 <section className="sp-facts iv-facts"><div className="wrap">
 <ul><li><strong>{committees.length}</strong><span>industry committees</span></li><li><strong>{upcoming.length}</strong><span>events a year to meet founders</span></li></ul>
@@ -35,13 +37,13 @@ export function Investors() {
 
 <section className="pad"><div className="wrap sp-why">
 <div><h2>Why invest <span className="pen">through TGBF?<Scribble kind="underline" /></span></h2>
-<h3>Sectors you’ll see</h3><ul className="sp-audiences">{committees.map(c => <li key={c.href}>{c.name}</li>)}</ul></div>
+<h3>Sectors you’ll see</h3><ul className="sp-audiences">{sectors.map(c => <li key={c.href}>{c.name}</li>)}</ul></div>
 <div className="sp-benefits">{reasons.map(([title, text]) => <article className="benefit" key={title}><h3>{title}</h3><p>{text}</p></article>)}</div>
 </div></section>
 
 <section className="pad ivory" id="ideas"><div className="wrap">
 <p className="kicker">Founder ideas</p><h2>Ideas looking for investors</h2><p className="sp-lede">Founder ideas will be listed here as the forum begins reviewing them. Join the investor network to hear about them first.</p>
-<ul className="iv-ideas">{[1, 2, 3].map(n => <li key={n}><p className="iv-tag">Sector to be announced</p><h3>Idea to be announced</h3><dl><div><dt>Stage</dt><dd>To be announced</dd></div><div><dt>Seeking</dt><dd>To be announced</dd></div></dl></li>)}</ul>
+<div className="iv-notify"><div><p className="iv-tag">Coming soon</p><h3>The first founder ideas are being prepared</h3><p>Each listing will show the sector, the stage of the business and what the founder is looking for. Investors in the network will see them before they appear here.</p></div><a className="btn gold" href="#investor-interest">Notify me when ideas are listed <Icon name="arrowRight" /></a></div>
 </div></section>
 
 <section className="pad" id="how"><div className="wrap">
@@ -53,15 +55,15 @@ export function Investors() {
 </div></section>
 
 <section id="investor-interest" className="dark pad"><div className="wrap join-grid"><div>
-<h2>Join the investor network</h2><p id="investor-preview">Review your draft here, then send it from your email app. You can also write to info@tgbf.com.</p><address className="contact-details"><a href="tel:+12147855046">Phone: +1 214 785-5046</a><a href="mailto:info@tgbf.com">Email: info@tgbf.com</a></address></div>
+<h2>Join the investor network</h2><p id="investor-preview">Review your draft here, then send it from your email app. You can also write to teluguglobalbusinessforum@gmail.com.</p><address className="contact-details"><a href="tel:+12147855046">Phone: +1 214 785-5046</a><a href="mailto:teluguglobalbusinessforum@gmail.com">Email: teluguglobalbusinessforum@gmail.com</a></address></div>
 <form method="dialog" id="investor-form" className="form" aria-labelledby="investor-form-title" aria-describedby="investor-preview">
 <h3 id="investor-form-title">Investor interest</h3><div className="fields">
-<label>Full name<input name="name" type="text" autoComplete="name" required /></label><label>Firm or organization (optional)<input name="company" type="text" autoComplete="organization" /></label><label>Email<input name="email" type="email" autoComplete="email" required /></label><label>Phone / WhatsApp (optional)<input name="phone" type="tel" autoComplete="tel" /></label><label>Country<input name="country" type="text" autoComplete="country-name" required /></label>
+<label>Full name<input name="name" type="text" autoComplete="name" required /></label><label>Firm or organization (optional)<input name="company" type="text" autoComplete="organization" /></label><label>Email<input name="email" type="email" autoComplete="email" required /></label><label>Phone / WhatsApp (optional)<input name="phone" type="tel" inputMode="tel" pattern="[\+0-9 \(\)\.\-]{7,20}" title="Use digits, spaces, +, dashes or brackets, at least 7 characters" autoComplete="tel" /></label><label>Country<input name="country" type="text" autoComplete="country-name" required /></label>
 <label>Investor type<select name="type" required><option value="">Select an option</option>{investorTypes.map(t => <option key={t}>{t}</option>)}</select></label>
 <label>Typical investment (optional)<select name="range"><option value="">Select a range</option>{ranges.map(r => <option key={r}>{r}</option>)}</select></label>
-<label>Sector of interest<select name="sector" required><option value="">Select a sector</option><option>Open to all sectors</option>{committees.map(c => <option key={c.href}>{c.name}</option>)}</select></label>
+<label>Sector of interest<select name="sector" required><option value="">Select a sector</option><option>Open to all sectors</option>{sectors.map(c => <option key={c.href}>{c.name}</option>)}</select></label>
 <label className="wide">Message<textarea name="message" rows="4" /></label></div>
-<label className="check"><input type="checkbox" name="consent" required />I agree to be contacted by TGBF about investor opportunities.</label>
+<label className="check"><input type="checkbox" name="consent" required />I agree to be contacted by TGBF about investor opportunities. See our <a href="/privacy/">Privacy Policy</a>.</label>
 <button className="btn gold">Review email draft<Icon name="arrowRight" /></button><p role="status" /></form></div></section>
 
 <section className="pad"><div className="wrap">

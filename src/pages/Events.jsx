@@ -2,9 +2,9 @@ import {Scribble} from '../Icons.jsx';
 import {EventTimeline, past} from '../EventList.jsx';
 export function Events() {
   return (
-<main id="main">
+<main id="main" tabIndex={-1}>
 <section className="page-intro dark"><div className="wrap">
-<nav className="crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav><h1><span className="pen">Events<Scribble kind="underline" /></span></h1><p>Explore the gatherings proposed for founders, investors, students and industry leaders.</p><img className="interior" src="/assets/globe.webp" alt="" /></div></section>
+<nav className="crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav><h1><span className="pen">Events<Scribble kind="underline" /></span></h1><p>Explore the gatherings proposed for founders, investors, students and industry leaders.</p><img className="interior" src="/assets/globe.webp" width="1200" height="800" fetchPriority="high" alt="" /></div></section>
 <section id="annual-summit" className="ivory pad" aria-labelledby="summit-title">
 <div className="wrap about-grid">
 <div>
@@ -14,7 +14,7 @@ export function Events() {
 <p><strong>Date and location to be announced.</strong></p>
 <a className="text-link" href="/summit/">Explore the Annual Summit</a>
 </div>
-<div className="assembly" aria-hidden="true"><img className="gathering" src="/assets/event-1.jpg" alt="" loading="lazy" /><span className="portrait-tile part3" /><span className="portrait-tile part2" /><Scribble kind="swoop" /><div className="monogram"><img src="/assets/logo.webp" loading="lazy" alt="" /></div></div>
+<div className="assembly" aria-hidden="true"><img className="gathering" src="/assets/event-1.jpg" width="720" height="480" alt="" loading="lazy" /><span className="portrait-tile part3" /><span className="portrait-tile part2" /><Scribble kind="swoop" /><div className="monogram"><img src="/assets/logo-small.webp" width="112" height="112" loading="lazy" alt="" /></div></div>
 </div>
 </section>
 <section id="upcoming" className="pad ev-section"><div className="wrap"><p className="kicker">Our calendar</p>

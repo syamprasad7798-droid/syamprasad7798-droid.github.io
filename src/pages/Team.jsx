@@ -6,9 +6,9 @@ const executive = ['National President', 'Treasurer', 'Secretary'];
 
 export function Team() {
   return (
-<main id="main">
+<main id="main" tabIndex={-1}>
 <section className="page-intro dark"><div className="wrap">
-<nav className="crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav><p className="kicker">Leadership</p><h1>Our Team</h1><p>Meet the people guiding the Telugu Global Business Forum, from its founder and advisors to the leaders of each committee.</p><img className="interior" src="/assets/banyan.webp" alt="" /></div></section>
+<nav className="crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav><p className="kicker">Leadership</p><h1>Our Team</h1><p>Meet the people guiding the Telugu Global Business Forum, from its founder and advisors to the leaders of each committee.</p><img className="interior" src="/assets/banyan.webp" width="1200" height="800" fetchPriority="high" alt="" /></div></section>
 
 <section className="pad tm-section" id="founder"><div className="wrap tm-founder">
 <div><p className="kicker">Where it began</p><h2>Founder</h2><p>The person who started the forum and set its founding vision. A full profile will be shared here soon.</p></div>

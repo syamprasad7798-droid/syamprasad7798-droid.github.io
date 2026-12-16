@@ -10,7 +10,7 @@ function EventCard({event, number}) {
 <li className="ev-card ev-featured" style={{backgroundImage: `url('${event.image}')`}}>
 {num}<p className="ev-type">{event.type}</p><h3>{event.name}</h3>
 <p className="ev-date"><Icon name="calendar" />{event.date}</p>
-<a className="inline" href={event.href}>Learn more <Icon name="arrowRight" /></a>
+<a className="inline" href={event.href}>Learn about the {event.name} <Icon name="arrowRight" /></a>
 </li>);
   return (
 <li className="ev-card ev-open">
@@ -31,7 +31,15 @@ export function UpcomingEventsBand() {
 <section className="pad ev-home" id="upcoming-events" aria-labelledby="ev-home-title"><div className="wrap">
 <div className="ev-head"><div><p className="kicker">Upcoming events</p><h2 id="ev-home-title">What’s coming up</h2></div>
 <a className="inline" href="/events/#upcoming">See all events <Icon name="arrowRight" /></a></div>
-<UpcomingEvents limit={4} />
+<ol className="ev-grid ev-grid-home">
+<EventCard event={upcoming[0]} number={1} />
+<li className="ev-card ev-open ev-summary">
+<p className="ev-type">Committee-led events</p><h3>{upcoming.length - 1} more gatherings this year</h3>
+<p className="ev-date"><Icon name="calendar" />Dates to be announced</p>
+<p className="ev-hint">Committees will announce each event here as plans are confirmed.</p>
+<a className="inline" href="#newsletter">Get event updates <Icon name="arrowRight" /></a>
+</li>
+</ol>
 </div></section>
   );
 }
@@ -48,7 +56,7 @@ export function EventTimeline() {
 <p className="ev-type">Event {i + 1} of {upcoming.length} · {e.type}</p>
 <h3>{e.name}</h3>
 <p className="ev-date"><Icon name="calendar" />{e.date}</p>
-{summit ? <a className="inline" href={e.href}>Learn more <Icon name="arrowRight" /></a>
+{summit ? <a className="inline" href={e.href}>Learn about the {e.name} <Icon name="arrowRight" /></a>
   : <p className="ev-hint">Any committees can come together to organize this event.</p>}
 </div>
 </li>);

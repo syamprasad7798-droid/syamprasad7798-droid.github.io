@@ -1,3 +1,4 @@
+import {EMAIL, FORM_ENDPOINT, FORM_KEY} from './site.js';
 
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -175,7 +176,7 @@ if (sponsor) {
 const draft = document.createElement('dialog');
 draft.setAttribute('aria-labelledby','draft-title');
 draft.innerHTML = `<h2 id="draft-title">Review your email</h2>
-<p>To <strong>info@tgbf.com</strong></p>
+<p>To <strong>${EMAIL}</strong></p>
 <pre tabindex="0"></pre>
 <p>Nothing has been sent. Send this draft in your email app or copy the message into your preferred email service.</p>
 <div class="actions"><a class="btn gold">Open email app</a><button class="inline" data-copy>Copy message</button><button class="inline" data-edit>Edit details</button></div><div role="status"></div>`;
@@ -194,7 +195,7 @@ draft.querySelector('[data-copy]').onclick = async () => {
   }
 };
 for (const current of document.forms) {
-  current.addEventListener('submit', event => {
+  current.addEventListener('submit', async event => {
     event.preventDefault();
     const subject = current.querySelector('h3').textContent;
     const lines = Array.from(new FormData(current), ([key,value]) => {
@@ -205,11 +206,32 @@ for (const current of document.forms) {
     }).filter(Boolean);
     const request = current.id === 'newsletter' ? 'Please subscribe me to your newsletter.' :
       current===form ? 'I am interested in founding membership.' :
-      current.id === 'investor-form' ? 'I am interested in joining the investor network.' : 'I would like to discuss sponsorship.';
+      current.id === 'investor-form' ? 'I am interested in joining the investor network.' :
+      current.id === 'contact-form' ? 'I have a question for TGBF.' : 'I would like to discuss sponsorship.';
     const body = ['Hello TGBF,', '', request, '', ...lines].join('\n');
+    // With a form service configured, send the details directly and thank the visitor.
+    if (FORM_ENDPOINT) {
+      const status = current.querySelector('[role=status]');
+      const button = current.querySelector('button:not([type=button])');
+      if (button) button.disabled = true;
+      if (status) status.textContent = 'Sending…';
+      try {
+        const fields = Object.fromEntries(new FormData(current));
+        const response = await fetch(FORM_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json', Accept:'application/json'},
+          body: JSON.stringify({...(FORM_KEY ? {access_key: FORM_KEY} : {}), subject: 'TGBF website: ' + subject, from_name: 'TGBF website', ...fields, message: body})});
+        if (!response.ok) throw new Error(response.status);
+        current.reset();
+        if (status) status.textContent = 'Thank you. Your message has been sent, and the forum will reply by email.';
+        if (button) button.disabled = false;
+        return;
+      } catch {
+        if (button) button.disabled = false;
+        if (status) status.textContent = 'We couldn’t send that automatically, so here is an email draft instead.';
+      }
+    }
     feedback.textContent = '';
     message.textContent = body;
-    draft.querySelector('a').href = 'mailto:info@tgbf.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    draft.querySelector('a').href = `mailto:${EMAIL}?subject=`  + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     draft.showModal();
     draft.scrollTop=0;
   });

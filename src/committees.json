@@ -25,7 +25,18 @@
       "takeaway": "A comparison sheet showing where the tool helps, where a person needs to check the work and whether a pilot is worthwhile."
     },
     "contributors": "Engineers, AI practitioners and business operators who can demonstrate a tool or bring a process worth improving.",
-    "getInvolved": "Describe one recurring task in your business that you would like the group to examine."
+    "getInvolved": "Describe one recurring task in your business that you would like the group to examine.",
+    "keywords": [
+      "technology",
+      "tech",
+      "AI",
+      "artificial intelligence",
+      "software",
+      "automation",
+      "digital tools",
+      "startups",
+      "innovation"
+    ]
   },
   {
     "href": "/committees/events-and-programs/",
@@ -53,7 +64,16 @@
       "takeaway": "A session brief with an audience, facilitator, exercise and a concrete takeaway."
     },
     "contributors": "Event producers, facilitators, speakers and volunteers who can plan a session or host participants on the day.",
-    "getInvolved": "Propose a session and name one thing attendees should be able to do by the end."
+    "getInvolved": "Propose a session and name one thing attendees should be able to do by the end.",
+    "keywords": [
+      "events",
+      "summit",
+      "workshops",
+      "conferences",
+      "programs",
+      "networking",
+      "meetups"
+    ]
   },
   {
     "href": "/committees/women-in-business/",
@@ -88,7 +108,16 @@
       "takeaway": "A first offer in your own words, an estimate of your starting costs and one person you could speak with to test the idea."
     },
     "contributors": "Women exploring entrepreneurship for the first time are welcome, including those still looking for an idea. Women already in business, mentors, buyers and funding professionals can contribute by sharing experience or making an introduction.",
-    "getInvolved": "What would make it easier for you to start? Tell us what you enjoy doing, the business you’re imagining or the question you’d like a mentor to help you answer."
+    "getInvolved": "What would make it easier for you to start? Tell us what you enjoy doing, the business you’re imagining or the question you’d like a mentor to help you answer.",
+    "keywords": [
+      "women",
+      "women founders",
+      "female entrepreneurs",
+      "mentorship",
+      "mentor",
+      "leadership",
+      "networking"
+    ]
   },
   {
     "href": "/committees/legal-and-governance/",
@@ -116,7 +145,16 @@
       "takeaway": "A sample decision record and a list of charter questions for qualified review."
     },
     "contributors": "Governance volunteers, qualified legal professionals and nonprofit administrators with experience preparing charters or board records.",
-    "getInvolved": "Describe a governance process you have helped a volunteer-led organization put into practice."
+    "getInvolved": "Describe a governance process you have helped a volunteer-led organization put into practice.",
+    "keywords": [
+      "legal",
+      "law",
+      "governance",
+      "compliance",
+      "contracts",
+      "bylaws",
+      "nonprofit"
+    ]
   },
   {
     "href": "/committees/digital-media/",
@@ -144,7 +182,16 @@
       "takeaway": "A publishable draft and a short list of facts that still need confirmation."
     },
     "contributors": "Writers, editors, photographers, designers and accessibility-minded web contributors who can make program information easier to use.",
-    "getInvolved": "Suggest a founder story or share the kind of digital content you would like to help produce."
+    "getInvolved": "Suggest a founder story or share the kind of digital content you would like to help produce.",
+    "keywords": [
+      "media",
+      "marketing",
+      "social media",
+      "content",
+      "branding",
+      "communications",
+      "video"
+    ]
   },
   {
     "href": "/committees/student-and-young-entrepreneurs/",
@@ -172,7 +219,19 @@
       "takeaway": "A one-page experiment and a first customer question."
     },
     "contributors": "Students, young founders, educators, alumni and mentors who enjoy helping first-time entrepreneurs.",
-    "getInvolved": "Share an idea you would like to test or a skill you could teach."
+    "getInvolved": "Share an idea you would like to test or a skill you could teach.",
+    "keywords": [
+      "students",
+      "youth",
+      "young entrepreneurs",
+      "college",
+      "startups",
+      "first business",
+      "mentorship",
+      "mentor",
+      "pitch",
+      "internships"
+    ]
   },
   {
     "href": "/committees/finance-sponsorship-and-membership/",
@@ -200,7 +259,18 @@
       "takeaway": "A program budget and a short plan for welcoming participants."
     },
     "contributors": "Community organizers, finance professionals, sponsor representatives and volunteers interested in the member experience.",
-    "getInvolved": "Tell us how you could welcome new members, plan a budget or help develop a sponsorship proposal."
+    "getInvolved": "Tell us how you could welcome new members, plan a budget or help develop a sponsorship proposal.",
+    "keywords": [
+      "finance",
+      "funding",
+      "fundraising",
+      "sponsorship",
+      "sponsors",
+      "membership",
+      "members",
+      "budget",
+      "investors"
+    ]
   },
   {
     "href": "/committees/real-estate/",
@@ -228,7 +298,15 @@
       "takeaway": "A site-visit checklist and questions for a local property professional."
     },
     "contributors": "Property entrepreneurs, brokers, developers and professionals who operate or maintain buildings.",
-    "getInvolved": "Share the market or property service you would like to explore."
+    "getInvolved": "Share the market or property service you would like to explore.",
+    "keywords": [
+      "real estate",
+      "property",
+      "housing",
+      "construction",
+      "investment",
+      "realtor"
+    ]
   },
   {
     "href": "/committees/health-care/",
@@ -256,7 +334,17 @@
       "takeaway": "A workflow sketch, a user question and an operational measure to test."
     },
     "contributors": "Health care entrepreneurs, clinicians, administrators, technology builders and investors with sector experience.",
-    "getInvolved": "Describe a service challenge or an operational lesson you could share."
+    "getInvolved": "Describe a service challenge or an operational lesson you could share.",
+    "keywords": [
+      "health",
+      "healthcare",
+      "medical",
+      "doctors",
+      "clinics",
+      "hospitals",
+      "pharmacy",
+      "patients"
+    ]
   },
   {
     "href": "/committees/retail-and-local-services/",
@@ -284,7 +372,16 @@
       "takeaway": "A trial price and a small launch plan you can test with local customers."
     },
     "contributors": "Shop owners, online retailers, tutors, dance teachers, sports coaches, swim school operators and people preparing to start a local business.",
-    "getInvolved": "Tell us about the product you sell or the service you offer, and one question you would like to discuss with other owners."
+    "getInvolved": "Tell us about the product you sell or the service you offer, and one question you would like to discuss with other owners.",
+    "keywords": [
+      "retail",
+      "shops",
+      "stores",
+      "small business",
+      "local services",
+      "franchise",
+      "e-commerce"
+    ]
   },
   {
     "href": "/committees/hospitality/",
@@ -312,6 +409,15 @@
       "takeaway": "A service plan and a checklist for the shift lead."
     },
     "contributors": "Hotel and restaurant operators, caterers, guest-service professionals and aspiring hospitality founders.",
-    "getInvolved": "Share the guest experience you want to create or an operating challenge you have solved."
+    "getInvolved": "Share the guest experience you want to create or an operating challenge you have solved.",
+    "keywords": [
+      "hospitality",
+      "hotels",
+      "restaurants",
+      "food",
+      "travel",
+      "lodging",
+      "catering"
+    ]
   }
 ]

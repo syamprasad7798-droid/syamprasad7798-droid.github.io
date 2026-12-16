@@ -1,5 +1,5 @@
 export function Summit() {
-  return <main id="main">
+  return <main id="main" tabIndex={-1}>
     <section className="summit-cover pad"><div className="wrap"><nav className="crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav><p className="kicker">The TGBF annual meetup</p><h1>Annual Summit</h1><p>A gathering for entrepreneurs, students and business leaders to meet the people behind the businesses, share what they’ve learned and find their next collaborator.</p><strong>Date and location to be announced.</strong></div></section>
     <section className="pad ivory"><div className="wrap"><h2>At the meetup</h2><p>The proposed program brings three kinds of conversation to the same gathering.</p><div className="mission-cards">
       <article><h3>Founder conversations</h3><p>Hear how business owners found their first customers and what they learned when an early plan changed.</p></article>

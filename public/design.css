@@ -54,7 +54,7 @@ header.solid{box-shadow:0 3px 20px #092e3209}
 .lead .inline{color:var(--night);text-decoration:none}
 .lead .inline:hover svg{transform:translateY(4px)}
 .portrait{position:relative;width:80%;aspect-ratio:1;margin-left:13%;isolation:isolate}
-.portrait:before{content:"";position:absolute;inset:-22% -35% -25% -50%;background:radial-gradient(#9b824f 1px, transparent 1.2px) center/6px 6px;mask:url(/assets/world-map.png) no-repeat center/contain;opacity:.25}
+.portrait:before{content:"";position:absolute;inset:-22% -35% -25% -50%;background:radial-gradient(#9b824f 1px, transparent 1.2px) center/6px 6px;mask:url(/assets/world-map.webp) no-repeat center/contain;opacity:.25}
 .faces,.satellite img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;position:relative}
 .faces{object-position:48% 50%}
 .track,.meridian{position:absolute;inset:-5%;border-radius:50%;border:1px solid #bf8c37b3}

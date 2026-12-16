@@ -54,7 +54,7 @@ export function Hero() {
 <g fill="#f7d28f"><circle cx="450" cy="47" r="3" /><circle cx="697" cy="355" r="4" />
 <path d="M718 68q1 15 15 16-14 1-15 16-1-15-15-16 14-1 15-16M173 464q1 11 11 12-10 1-11 12-1-11-11-12 10-1 11-12" /></g>
 </svg>
-<img className="piece handshake" src="/assets/handshake.webp" alt="A handshake woven from gold threads" fetchPriority="low" hidden={index !== 1} /><img className="piece" src="/assets/globe.webp" alt="A wire globe showing Asia and Africa" fetchPriority="low" hidden={index !== 2} /><img className="piece" src="/assets/banyan.webp" alt="A golden banyan tree" fetchPriority="low" hidden={index !== 3} /><div className="lens" ref={lens} style={{backgroundImage:"url("+artwork[index].src+")",scale:index>1?".84":"1"}} aria-hidden="true" /></div></div>
+<img className="piece handshake" src="/assets/handshake.webp" alt="A handshake woven from gold threads" loading="lazy" fetchPriority="low" hidden={index !== 1} /><img className="piece" src="/assets/globe.webp" alt="A wire globe showing Asia and Africa" loading="lazy" fetchPriority="low" hidden={index !== 2} /><img className="piece" src="/assets/banyan.webp" alt="A golden banyan tree" loading="lazy" fetchPriority="low" hidden={index !== 3} /><div className="lens" ref={lens} style={{backgroundImage:"url("+artwork[index].src+")",scale:index>1?".84":"1"}} aria-hidden="true" /></div></div>
 <div className="wrap cover"><div className="lead">
 <p className="kicker">Founding vision</p>
 <h1><span>Telugu Global</span><br /><em>Business <span className="pen">Forum<Scribble kind="underline" /></span></em></h1>

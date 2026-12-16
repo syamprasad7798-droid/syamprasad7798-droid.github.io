@@ -8,7 +8,7 @@ import { UpcomingEventsBand } from "../EventList.jsx";
 import { WomenSpotlight } from "../Shared.jsx";
 export function Home() {
   return (
-<main id="main">
+<main id="main" tabIndex={-1}>
 <Hero />
 <FindYourPath />
 <section id="about" className="ivory pad"><div className="wrap"><div className="summary"><div><p className="kicker">About the forum</p>
@@ -30,7 +30,7 @@ export function Home() {
 <p><strong>Date and location to be announced.</strong></p>
 <a className="text-link" href="/summit/">Explore the Annual Summit</a>
 </div>
-<div className="assembly" aria-hidden="true"><img className="gathering" src="/assets/event-1.jpg" alt="" loading="lazy" /><span className="portrait-tile part3" /><span className="portrait-tile part2" /><Scribble kind="swoop" /><div className="monogram"><img src="/assets/logo.webp" loading="lazy" alt="" /></div></div>
+<div className="assembly" aria-hidden="true"><img className="gathering" src="/assets/event-1.jpg" width="720" height="480" alt="" loading="lazy" /><span className="portrait-tile part3" /><span className="portrait-tile part2" /><Scribble kind="swoop" /><div className="monogram"><img src="/assets/logo-small.webp" width="112" height="112" loading="lazy" alt="" /></div></div>
 </div>
 </section>
 <UpcomingEventsBand />

@@ -2,18 +2,18 @@ import {ForumPurpose} from '../ForumPurpose.jsx';
 import {PersonCard} from '../Team.jsx';
 
 export function About() {
-  return <main id="main">
+  return <main id="main" tabIndex={-1}>
     <section className="page-intro dark">
       <div className="wrap">
         <nav className="crumbs" aria-label="Breadcrumb"><a href="/">Home</a></nav>
         <h1>About the Forum</h1>
         <p>Telugu Global Business Forum (TGBF) is a proposed global nonprofit connecting entrepreneurs, students, professionals and investors across the Telugu diaspora.</p>
-        <img className="interior" src="/assets/globe.webp" alt=""/>
+        <img className="interior" src="/assets/globe.webp" width="1200" height="800" fetchPriority="high" alt="" />
       </div>
     </section>
     <section className="pad ivory">
       <div className="wrap forum-story">
-        <img src="/assets/community.webp" alt="Two entrepreneurs in conversation"/>
+        <img src="/assets/community.webp" width="1200" height="800" loading="lazy" alt="Two entrepreneurs in conversation"/>
         <div>
           <h2>Who we bring together</h2>
           <p>A student with a first idea might need help finding someone to test it. A business owner entering a new market might need an introduction to a local partner.</p>

@@ -10,9 +10,9 @@ export function Committee({path}) {
   const join = '/membership/?committee=' + encodeURIComponent(c.name) + '#join';
   const image = c.purposeImage;
   return (
-<main id="main">
+<main id="main" tabIndex={-1}>
 <section className="page-intro dark"><div className="wrap">
-<nav className="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/committees/">Committees</a></nav><h1>{c.heading || c.name}</h1><p>{c.tagline}</p><img className="interior" src="/assets/globe.webp" alt="" /><div className="ordinal" aria-hidden="true">{String(index + 1).padStart(2, '0')}<svg aria-hidden="true" viewBox="0 0 40 40"><path fill="currentColor" d="M20 0Q21 18 40 20Q21 22 20 40Q19 22 0 20Q19 18 20 0" /></svg></div><a className="inline" href={join}>Express interest <Icon name="arrowUpRight" /></a></div></section>
+<nav className="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/committees/">Committees</a></nav><h1>{c.heading || c.name}</h1><p>{c.tagline}</p><img className="interior" src="/assets/globe.webp" width="1200" height="800" fetchPriority="high" alt="" /><div className="ordinal" aria-hidden="true">{String(index + 1).padStart(2, '0')}<svg aria-hidden="true" viewBox="0 0 40 40"><path fill="currentColor" d="M20 0Q21 18 40 20Q21 22 20 40Q19 22 0 20Q19 18 20 0" /></svg></div><a className="inline" href={join}>Express interest <Icon name="arrowUpRight" /></a></div></section>
 <section className="pad"><div className={'wrap profile-purpose' + (image ? ' women-purpose' : '')}>{image && <img className="women-discussion" loading="lazy" src={image.src} width={image.width} height={image.height} alt={image.alt} />}
 <h2>Our purpose</h2><p>{c.purpose}</p></div></section>
 <section className="pad ivory"><div className="wrap">
