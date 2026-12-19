@@ -19,7 +19,7 @@
 .ev-featured .ev-date{color:#ece4d2}
 .ev-featured .inline{margin-top:14px;color:var(--bright);text-decoration-color:#f4d49b80}
 
-/* Committee-led slots still to be planned */
+/* Event slots still to be planned */
 .ev-open{border:1.5px dashed #c5974c99;background:var(--ivory);color:var(--navy)}
 .ev-section.ivory .ev-open,.ev-home .ev-open{background:white}
 
@@ -59,7 +59,7 @@
  .ev-node,.ev-step-summit .ev-node{left:25px;top:20px;width:44px;height:44px;margin-left:-22px;font-size:17px}
  .ev-step-card,.ev-step:nth-child(even) .ev-step-card{grid-column:1;margin:0 0 0 64px}
 }
-/* Homepage: the summit plus one card summing up the committee-led events. */
+/* Homepage: the summit plus one card summing up the other events. */
 .ev-grid-home{grid-template-columns:repeat(2,minmax(0,1fr))}
 .ev-summary .inline{margin-top:auto;padding-top:14px}
 @media(max-width:560px){.ev-grid-home{grid-template-columns:1fr}}

@@ -9,7 +9,7 @@ const reasons = [
   ['Meet founders early', 'See ideas from Telugu entrepreneurs while they are still taking shape, before they reach a wider market.'],
   ['Ideas shaped by industry peers', `Founders work through their plans with ${committees.length} industry committees, so the ideas you see have already been questioned by people who know the field.`],
   ['A network that spans markets', 'Connect with founders and business owners across the Telugu community worldwide.'],
-  ['Meet in person', `Hear pitches and talk to founders at the Annual Summit and the forum’s ${upcoming.length - 1} committee-led events each year.`],
+  ['Meet in person', `Hear pitches and talk to founders at the Annual Summit and the forum’s ${upcoming.length - 1} other events each year.`],
 ];
 const steps = [
   ['Join the network', 'Tell us about your interests and the kinds of businesses you back.'],

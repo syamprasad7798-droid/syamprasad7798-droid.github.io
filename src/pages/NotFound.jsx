@@ -4,7 +4,7 @@ const links = [
   ['/', 'Home', 'Start from the forum’s homepage.'],
   ['/committees/', 'Committees', 'Browse the 11 industry committees.'],
   ['/membership/', 'Membership', 'See plans and join the forum.'],
-  ['/events/', 'Events', 'The Annual Summit and committee-led events.'],
+  ['/events/', 'Events', 'The Annual Summit and the year’s events.'],
   ['/contact/', 'Contact', 'Ask us where to find what you need.'],
 ];
 

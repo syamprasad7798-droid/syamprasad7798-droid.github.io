@@ -1,13 +1,13 @@
 {
   "upcoming": [
     {"name": "Annual Summit", "type": "Flagship event", "date": "Date to be announced", "href": "/summit/", "image": "/assets/event-1.jpg"},
-    {"name": "Event to be announced", "type": "Committee-led event", "date": "Date to be announced"},
-    {"name": "Event to be announced", "type": "Committee-led event", "date": "Date to be announced"},
-    {"name": "Event to be announced", "type": "Committee-led event", "date": "Date to be announced"},
-    {"name": "Event to be announced", "type": "Committee-led event", "date": "Date to be announced"},
-    {"name": "Event to be announced", "type": "Committee-led event", "date": "Date to be announced"},
-    {"name": "Event to be announced", "type": "Committee-led event", "date": "Date to be announced"},
-    {"name": "Event to be announced", "type": "Committee-led event", "date": "Date to be announced"}
+    {"name": "Event to be announced", "type": "Event", "date": "Date to be announced"},
+    {"name": "Event to be announced", "type": "Event", "date": "Date to be announced"},
+    {"name": "Event to be announced", "type": "Event", "date": "Date to be announced"},
+    {"name": "Event to be announced", "type": "Event", "date": "Date to be announced"},
+    {"name": "Event to be announced", "type": "Event", "date": "Date to be announced"},
+    {"name": "Event to be announced", "type": "Event", "date": "Date to be announced"},
+    {"name": "Event to be announced", "type": "Event", "date": "Date to be announced"}
   ],
   "past": []
 }

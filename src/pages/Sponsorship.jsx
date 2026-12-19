@@ -4,9 +4,9 @@ import {SponsorSlots, audiences, levels, extras} from '../Sponsors.jsx';
 import committees from '../committees.json';
 import {upcoming} from '../EventList.jsx';
 
-// Every event is either the Annual Summit or a committee-led event.
-const eventChoices = [upcoming[0].name, 'Committee-led event'];
-const sponsorValue = e => 'Event — ' + (e.href ? e.name : 'Committee-led event');
+// Every event is either the Annual Summit or one of the other events.
+const eventChoices = [upcoming[0].name, 'Another event'];
+const sponsorValue = e => 'Event — ' + (e.href ? e.name : 'Another event');
 
 const benefits = [
   ['Reach founders and business owners', 'Meet people working through the practical questions of starting and growing a business.'],
@@ -60,7 +60,7 @@ export function Sponsorship() {
 <section className="pad" id="events"><div className="wrap">
 <h2>Sponsor an event</h2><p className="sp-lede">Prefer something focused? Put your name behind one of the forum’s eight gatherings this year.</p>
 <div className="sp-split sp-events-only">
-<div><h3>{upcoming.length} events a year</h3><ol className="sp-events">{upcoming.map((e, i) => <li key={i}><span className="sp-event-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><span><strong>{e.href ? e.name : 'Committee-led event'}</strong><small>{e.href ? e.type : 'Organized by committees'} · {e.date}</small></span><a className="inline" href="#inquiry" data-sponsor={sponsorValue(e)} aria-label={'Inquire about sponsoring event ' + (i + 1)}>Inquire <Icon name="arrowRight" /></a></li>)}</ol></div>
+<div><h3>{upcoming.length} events a year</h3><ol className="sp-events">{upcoming.map((e, i) => <li key={i}><span className="sp-event-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><span><strong>{e.href ? e.name : 'Event'}</strong><small>{e.href ? e.type + ' · ' : ''}{e.date}</small></span><a className="inline" href="#inquiry" data-sponsor={sponsorValue(e)} aria-label={'Inquire about sponsoring event ' + (i + 1)}>Inquire <Icon name="arrowRight" /></a></li>)}</ol></div>
 </div>
 <div className="sp-extras"><h3>Add-ons and in-kind support</h3><ul>{extras.map(x => <li key={x}>{x}</li>)}</ul></div>
 </div></section>

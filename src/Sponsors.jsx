@@ -16,7 +16,7 @@ export function SponsorSpotlight() {
 <section className="sp-home pad" id="sponsors" aria-labelledby="sp-home-title"><div className="wrap sp-home-grid">
 <div><p className="kicker">Founding sponsors</p>
 <h2 id="sp-home-title">Founders go further with partners behind them.</h2>
-<p>Founding sponsors help bring the Annual Summit, committee-led events and the mentor network to life.</p>
+<p>Founding sponsors help bring the Annual Summit, the forum’s events and the mentor network to life.</p>
 <div className="actions"><a className="btn gold" href="/sponsorship/">Become a sponsor <Icon name="arrowRight" /></a></div></div>
 <div><SponsorSlots href="/sponsorship/#inquiry" /><p className="sp-note">Founding sponsor placements are open</p></div>
 </div></section>
