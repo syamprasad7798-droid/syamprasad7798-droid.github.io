@@ -15,7 +15,7 @@ const paths = [
     action: 'Offer to mentor', href: '/membership/?role=Mentor#join'
   },
   {
-    id: 'support', title: 'Support rising entrepreneurs', image: 'part3',
+    id: 'support', title: 'Power founder programs', image: 'part3',
     description: 'Help make a workshop, a founder gathering or a mentoring program possible through sponsorship or in-kind support.',
     action: 'Explore sponsorship', href: '/sponsorship/'
   }

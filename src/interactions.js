@@ -299,7 +299,7 @@ for (const button of document.querySelectorAll('[data-copy-text]')) {
       label.textContent = 'Copied';
     } catch {
       // No clipboard access: select the address so it can be copied by hand.
-      const value = button.closest('.cc-email')?.querySelector('.cc-value');
+      const value = button.closest('.cc-email, .fc-email')?.querySelector('.cc-value, .fc-value');
       if (value) getSelection().selectAllChildren(value);
       label.textContent = 'Selected';
     }
