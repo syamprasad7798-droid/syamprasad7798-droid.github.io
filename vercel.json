@@ -2,6 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": true,
   "redirects": [
+    {"source": "/:path*", "has": [{"type": "host", "value": "tgbf-swart.vercel.app"}], "destination": "https://teluguglobalbusinessforum.com/:path*", "permanent": true},
     {"source": "/index.html", "destination": "/", "permanent": true},
     {"source": "/:path*/index.html", "destination": "/:path*/", "permanent": true},
     {"source": "/sangamam/", "destination": "/summit/", "permanent": true},

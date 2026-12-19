@@ -12,7 +12,7 @@ for (const [path, name, file] of pages) {
 console.log(`Pre-rendered ${pages.length} pages.`);
 
 // Search engines: a sitemap of every page and a robots.txt that points to it.
-const SITE = 'https://tgbf-swart.vercel.app';
+const SITE = 'https://teluguglobalbusinessforum.com';
 const today = new Date().toISOString().slice(0, 10);
 const urls = Object.keys(routes).sort((a, b) => a.length - b.length || a.localeCompare(b));
 writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
